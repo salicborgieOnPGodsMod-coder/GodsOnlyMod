@@ -1,0 +1,3 @@
+displayName = Post Moon Lord Mod
+author = join Github salicbrogieOnPGodsMod
+version = 0.1
