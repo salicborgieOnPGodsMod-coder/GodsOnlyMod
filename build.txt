@@ -1,3 +1,5 @@
-displayName = Post Moon Lord Mod
+displayName = Gods Only Mod
 author = join Github salicbrogieOnPGodsMod
-version = 0.1
+version = 0.3.0
+modReferences = GodsOnlyMusic
+description = An original Terraria overhaul with void bosses, skyhold planetoids, vanilla rebalancing, original endgame gear, and quality-of-life features.

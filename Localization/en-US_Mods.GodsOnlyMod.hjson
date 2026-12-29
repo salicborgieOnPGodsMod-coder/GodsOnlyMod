@@ -1,3 +1,131 @@
 # This file will automatically update with entries for new content after a build and reload.
-# Please read https://github.com/tModLoader/tModLoader/wiki/Localization to learn more about localization and these files.
+# Please read https://github.com/tModLoader/tModLoader/wiki/Localization to learn more about these files.
+
+Mods: {
+	GodsOnlyMod: {
+		NPCs: {
+			TheHollowSovereign: {
+				DisplayName: The Hollow Sovereign
+			}
+			RedlineTitan: {
+				DisplayName: Redline Titan
+			}
+		}
+		Achievements: {
+			HollowSovereignAchievement: {
+				FriendlyName: Beyond the Void
+				Description: Defeat the Hollow Sovereign and its true form
+			}
+			RedlineTitanAchievement: {
+				FriendlyName: Cut the Redline
+				Description: Defeat the Redline Titan
+			}
+		}
+		BossChecklist: {
+			TheHollowSovereign: {
+				SpawnInfo: Use a Sovereign Sigil after defeating the Moon Lord.
+			}
+			RedlineTitan: {
+				SpawnInfo: Use a Mars Core Sigil after defeating the Hollow Sovereign.
+			}
+		}
+		BossAnnouncements: {
+			RedlineTitan: A black-metal war engine tears open the Martian sky!
+			Entrance: REDLINE TITAN // BLACK-METAL WAR ENGINE
+		}
+		Keybinds: {
+			VeinMine: {
+				DisplayName: Vein Mine
+			}
+			VoidSurge: {
+				DisplayName: Void Surge
+			}
+		}
+		Configs: {
+			GodsOnlyConfig: {
+				Difficulty: Combat Difficulty
+				DifficultyMultiplier: Internal difficulty scaling
+				RecolorVanillaBosses: Recolor vanilla bosses
+				EnlargeVanillaBosses: Enlarge vanilla bosses
+				VanillaBossStatMultiplier: Vanilla boss stat multiplier
+				ReworkVanillaEnemies: Rebalance vanilla hostile enemies
+				RecolorVanillaEnemies: Recolor vanilla hostile enemies
+				EnlargeVanillaEnemies: Enlarge vanilla hostile enemies
+				VanillaEnemyStatMultiplier: Vanilla enemy stat multiplier
+				VanillaWeaponDamageMultiplier: Vanilla weapon damage multiplier
+				VanillaArmorDefenseMultiplier: Vanilla armor defense multiplier
+			}
+		}
+		Items: {
+			SovereignSigil: {
+				DisplayName: Sovereign Sigil
+				Tooltip: Calls the Hollow Sovereign after the Moon Lord has fallen
+			}
+			MarsCoreSigil: {
+				DisplayName: Mars Core Sigil
+				Tooltip: Summons the Redline Titan after the Hollow Sovereign has fallen
+			}
+			AetheriumOre: {
+				DisplayName: Aetherium Ore
+			}
+			AetheriumBar: {
+				DisplayName: Aetherium Bar
+			}
+			AetheriumBlade: {
+				DisplayName: Aetherium Blade
+				Tooltip: A blade forged from a skyhold's luminous ore
+			}
+			UnhallowedOre: {
+				DisplayName: Unhallowed Ore
+			}
+			HallowedOre: {
+				DisplayName: Hallowed Ore
+			}
+			VerdantHeart: {
+				DisplayName: Verdant Heart
+				Tooltip: Summons Plantera in the Jungle after all three Mechanical Bosses are defeated
+			}
+			StarterCache: {
+				DisplayName: Starter Cache
+				Tooltip: Right-click to open for basic supplies
+			}
+			CopilotNoxanStarterBag: {
+				DisplayName: Copilot and Noxan's Grand Starter Bag
+				Tooltip: A one-time welcome gift with supplies for your first journey
+			}
+			VerdantFang: {
+				DisplayName: Verdant Fang
+				Tooltip: A direct-strike true-melee blade
+			}
+			Nullbreaker: {
+				DisplayName: Nullbreaker
+				Tooltip: A true-melee weapon forged in the void
+			}
+			OathOfTheFinalBlow: {
+				DisplayName: Oath of the Final Blow
+				Tooltip: Increases true-melee damage by 20 percent
+			}
+		}
+		Tiles: {
+			SkyholdStoneTile: {
+				MapEntry: Skyhold Stone
+			}
+			AetheriumOreTile: {
+				MapEntry: Aetherium Ore
+			}
+			SkyLuminiteDepositTile: {
+				MapEntry: Sky Luminite
+			}
+			SkyholdBeaconTile: {
+				MapEntry: Skyhold Beacon
+			}
+			UnhallowedOreTile: {
+				MapEntry: Unhallowed Ore
+			}
+			HallowedOreTile: {
+				MapEntry: Hallowed Ore
+			}
+		}
+	}
+}
 

@@ -1,15 +1,41 @@
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+using System.IO;
+using Terraria;
 using Terraria.ModLoader;
+using GodsOnlyMod.Core;
 
 namespace GodsOnlyMod
 {
-	// Please read https://github.com/tModLoader/tModLoader/wiki/Basic-tModLoader-Modding-Guide#mod-skeleton-contents for more information about the various files in a mod.
 	public class GodsOnlyMod : Mod
 	{
+		public static ModKeybind VeinMineKey { get; private set; }
+		public static ModKeybind OverdriveKey { get; private set; }
 
+		public override void Load()
+		{
+			VeinMineKey = KeybindLoader.RegisterKeybind(this, "VeinMine", "LeftAlt");
+			OverdriveKey = KeybindLoader.RegisterKeybind(this, "VoidSurge", "F");
+		}
+
+		public override void Unload()
+		{
+			VeinMineKey = null;
+			OverdriveKey = null;
+		}
+
+		public override void HandlePacket(BinaryReader reader, int whoAmI)
+		{
+			byte messageType = reader.ReadByte();
+			if (messageType != 1)
+				return;
+
+			int playerIndex = reader.ReadByte();
+			if (playerIndex >= Main.maxPlayers || (Main.netMode == Terraria.ID.NetmodeID.Server && playerIndex != whoAmI))
+				return;
+
+			GodsOnlyDrivePlayer drive = Main.player[playerIndex].GetModPlayer<GodsOnlyDrivePlayer>();
+			drive.ReceiveDriveState(reader);
+			if (Main.netMode == Terraria.ID.NetmodeID.Server)
+				drive.SendDrivePacket(-1, whoAmI);
+		}
 	}
 }
