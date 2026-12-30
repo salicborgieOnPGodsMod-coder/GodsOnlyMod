@@ -12,5 +12,8 @@
 	<ItemGroup>
 	  <Folder Include="Content\Walls\" />
 	</ItemGroup>
+	<ItemGroup>
+	  <None Include="GodsOnlyMusic\GodsOnlyMusic.csproj" />
+	</ItemGroup>
 
 </Project>

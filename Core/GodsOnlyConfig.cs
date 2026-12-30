@@ -55,4 +55,12 @@ namespace GodsOnlyMod.Core
             _ => 1f
         };
     }
+
+    public class GodsOnlyWorldGenConfig : ModConfig
+    {
+        public override ConfigScope Mode => ConfigScope.ServerSide;
+
+        [DefaultValue(false)]
+        public bool LegendaryMode { get; set; }
+    }
 }

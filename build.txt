@@ -1,5 +1,6 @@
 displayName = Gods Only Mod
-author = join Github salicbrogieOnPGodsMod
-version = 0.3.0
+author = join Github salicborgieOnPGodsMod
+version = 0.3.6.7
 modReferences = GodsOnlyMusic
+sortAfter = GodsOnlyMusic
 description = An original Terraria overhaul with void bosses, skyhold planetoids, vanilla rebalancing, original endgame gear, and quality-of-life features.

@@ -29,7 +29,7 @@ namespace GodsOnlyMod.Content.Items
         public override void AddRecipes()
         {
             Recipe.Create(ItemID.HallowedBar)
-                .AddIngredient(ModContent.ItemType<HallowedOre>(), 4)
+                .AddIngredient(ModContent.ItemType<HallowedOre>(), 5)
                 .AddTile(TileID.AdamantiteForge)
                 .Register();
         }

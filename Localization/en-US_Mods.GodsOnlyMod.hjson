@@ -10,6 +10,135 @@ Mods: {
 			RedlineTitan: {
 				DisplayName: Redline Titan
 			}
+			MeridianPrism: {
+				DisplayName: Meridian Prism
+			}
+			PrismCinderWarden: {
+				DisplayName: Cinder Warden
+			}
+			PrismRiftDarter: {
+				DisplayName: Rift Darter
+			}
+			PrismShardMason: {
+				DisplayName: Shard Mason
+			}
+			PrismSiphon: {
+				DisplayName: Prism Siphon
+			}
+			PrismVeilstalker: {
+				DisplayName: Veilstalker
+			}
+			PrismAetherKite: {
+				DisplayName: Aether Kite
+			}
+			PrismRedlineSentinel: {
+				DisplayName: Redline Sentinel
+			}
+			VoidWormHead: {
+				DisplayName: Primordial Wyrm
+			}
+			VoidWormMinionHead: {
+				DisplayName: Void Wormling
+			}
+			VoidWormBody: {
+				DisplayName: Primordial Wyrm
+			}
+			VoidWormTail: {
+				DisplayName: Primordial Wyrm
+			}
+			VoidSlime: {
+				DisplayName: Void Slime
+			}
+			VoidCrawler: {
+				DisplayName: Void Crawler
+			}
+			VoidEye: {
+				DisplayName: Void Eye
+			}
+			VoidDrone: {
+				DisplayName: Void Drone
+			}
+			VoidStalker: {
+				DisplayName: Void Stalker
+			}
+			TrenchEel: {
+				DisplayName: Trench Eel
+			}
+			PressureJelly: {
+				DisplayName: Pressure Jelly
+			}
+			ColossalShark: {
+				DisplayName: Colossal Shark
+			}
+			DreadAngler: {
+				DisplayName: The Dread Angler
+			}
+			AbyssalColossus: {
+				DisplayName: Abyssal Colossus
+			}
+			HollowLeviathan: {
+				DisplayName: The Hollow Leviathan
+			}
+			AbyssalDuke: {
+				DisplayName: Abyssal Duke
+			}
+			LivingDarkness: {
+				DisplayName: The Living Darkness
+			}
+			VoidforgedAxiom: {
+				DisplayName: Axiom-9, the Law-Breaker
+			}
+			VoidforgedVantor: {
+				DisplayName: Vantor, the World-Anvil
+			}
+			VoidforgedSeraphel: {
+				DisplayName: Seraphel, the Unbound Crown
+			}
+			AetherfallScout: {
+				DisplayName: Aetherfall Scout
+			}
+			AetherfallSentinel: {
+				DisplayName: Aetherfall Sentinel
+			}
+			AetherfallSovereign: {
+				DisplayName: Aetherfall Sovereign
+			}
+		}
+		Buffs: {
+			VoidPressureDebuff: {
+				DisplayName: Abyssal Pressure
+				Description: Crushing pressure drains life and weakens defense without a Void Diving Suit
+			}
+			GloamWispBuff: {
+				DisplayName: Gloam Wisp
+				Description: A Gloam Wisp fights beside you
+			}
+			StarforgedBroodcallerBuff: {
+				DisplayName: Starforged Broodcaller
+				Description: A starforged broodling fights beside you
+			}
+		}
+		Biomes: {
+			OceanBelowBiome: {
+				DisplayName: Ocean Below
+			}
+			MarianaTrenchBiome: {
+				DisplayName: Mariana Trench
+			}
+			VoidDepthsBiome: {
+				DisplayName: Void Depths
+			}
+		}
+		Tiles: {
+			OceanStoneTile: { MapEntry: "Ocean Stone" }
+			MarianaStoneTile: { MapEntry: "Mariana Stone" }
+			AncientRuinTile: { MapEntry: "Ancient Ruin Brick" }
+			VoidstoneTile: { MapEntry: Voidstone }
+			VoidDirtTile: { MapEntry: "Void Dirt" }
+			VoidGrassTile: { MapEntry: "Void Grass" }
+			GlowingCoralTile: { MapEntry: "Glowing Coral" }
+			VoidCrystalTile: { MapEntry: "Void Crystal" }
+			VoidGlowTreeTile: { MapEntry: "Void Tree" }
 		}
 		Achievements: {
 			HollowSovereignAchievement: {
@@ -20,6 +149,47 @@ Mods: {
 				FriendlyName: Cut the Redline
 				Description: Defeat the Redline Titan
 			}
+			MeridianPrismAchievement: {
+				FriendlyName: Break the Meridian
+				Description: Break the Meridian Prism's shield and defeat its core
+			}
+			StarforgedWormAchievement: {
+				FriendlyName: The Long Descent
+				Description: Defeat the Primordial Wyrm and its brood
+			}
+		}
+		Events: {
+			MeridianPrism: {
+				Shielded: "Meridian shield weakened: {0}/{1} guardians defeated"
+				ShieldOpen: "Meridian shield broken! The prism is vulnerable."
+			}
+			Aetherfall: {
+				Started: "Aetherfall begins! Defeat the scouts and their sentinel."
+				SentinelArrives: "The Aetherfall Sentinel has entered the battle!"
+				SovereignArrives: "The Aetherfall Sovereign descends!"
+				Completed: "The Aetherfall has ended. The sky is yours again."
+			}
+		}
+		Bestiary: {
+			AetherfallScout: "An Aetherfall raider drawn to the beacon's signal. It circles its prey before launching tracking shards."
+			AetherfallSentinel: "The event's guardian protects the rift with measured volleys. Its defeat clears the way for the Sovereign."
+			AetherfallSovereign: "A monarch from beyond the rift. Its sweeping shard patterns grow fiercer as its crown fractures."
+			VanillaKingSlime: "The earliest crown to challenge a new hero. The Gods Only order begins its formal trials here."
+			VanillaEye: "A night-born watcher. The order requires it to fall before the world's evil can be challenged."
+			VanillaEvil: "The world's evil awakens only after the Eye is defeated; its defeat opens the path to the jungle and dungeon trials."
+			VanillaQueenBee: "The jungle's queen guards the route to Skeletron and the coming underworld trial."
+			VanillaSkeletron: "The dungeon's guardian must fall before the frozen giant and the Wall of Flesh."
+			VanillaDeerclops: "The cold giant is a later pre-Hardmode test, encountered after Skeletron."
+			VanillaWall: "The final pre-Hardmode trial. Its defeat transforms the world and unlocks Hardmode."
+			VanillaMechs: "The Twins follow Queen Slime, Skeletron Prime follows the Twins, and the Destroyer is the final mechanical trial, summoned with Souls of Fright."
+			VanillaQueenSlime: "The Hallow's gelatinous champion is the first Hardmode gate before the mechanical sequence begins."
+			VanillaPlantera: "The Jungle's guardian follows the Mechanical Bosses and opens the way to Golem."
+			VanillaGolem: "The temple's stone guardian stands between Plantera and the final lunar trials."
+			VanillaFishron: "The Duke is a post-Plantera ocean challenge for well-prepared adventurers."
+			VanillaEmpress: "The Empress of Light emerges after Plantera and tests both aim and movement."
+			VanillaCultist: "The cult gathers only after Golem falls; breaking its ritual calls the lunar invasion."
+			VanillaMoonLord: "The final vanilla trial. Defeating it unlocks the Gods Only postgame."
+			VanillaEventBoss: "A formidable champion appears only during its corresponding invasion or moon event."
 		}
 		BossChecklist: {
 			TheHollowSovereign: {
@@ -28,10 +198,54 @@ Mods: {
 			RedlineTitan: {
 				SpawnInfo: Use a Mars Core Sigil after defeating the Hollow Sovereign.
 			}
+			VoidWormHead: {
+				SpawnInfo: Use a Void Snail Lure while wearing the Void Diving Suit in the post-Moon Lord Void Depths.
+			}
+			VoidforgedTriarchy: {
+				SpawnInfo: Use a Voidforged Sigil after defeating the Starforged Devourer.
+			}
+			Aetherfall: {
+				SpawnInfo: Use an Aetherfall Beacon after defeating the Moon Lord. Defeat 14 scouts and the sentinel to summon the Sovereign.
+			}
+			AetherfallSentinel: {
+				SpawnInfo: The Sentinel appears after 8 Aetherfall Scout kills during the event.
+			}
+			AetherfallSovereign: {
+				SpawnInfo: The Sovereign descends after 14 scouts and the Sentinel are defeated.
+			}
 		}
 		BossAnnouncements: {
 			RedlineTitan: A black-metal war engine tears open the Martian sky!
 			Entrance: REDLINE TITAN // BLACK-METAL WAR ENGINE
+			VoidWorm: A primordial presence stirs in the lightless depths!
+			VoidWormPhaseTwo: The Primordial Wyrm tears through the dark with renewed fury!
+			VoidWormPhaseThree: The Primordial Wyrm vanishes into the living abyss!
+			WormNeedsRoom: There is not enough room for the full worm chain. Clear space and summon it again.
+			BossSummonCooldown: "Wait {0}s before summoning another boss."
+			VoidforgedAwakens: Axiom-9 awakens: the engines that drafted the laws of creation are stirring!
+			VoidforgedTrio: The seal fractures; Vantor and Seraphel join the assault!
+			VoidforgedReforged: The Threefold Engine reforges itself at 70.5% power!
+			AetherfallStarted: A beacon fractures the sky and summons the Aetherfall!
+			AetherfallSentinel: The Aetherfall Sentinel rises to guard the rift!
+			AetherfallSovereign: The Aetherfall Sovereign descends through the breach!
+			EyeRequiresSlimeKing: Defeat King Slime before summoning the Eye of Cthulhu.
+			EvilRequiresEye: Defeat the Eye of Cthulhu before summoning your world's evil boss.
+			QueenBeeRequiresEvil: Defeat your world's evil boss before summoning Queen Bee.
+			SkeletronRequiresQueenBee: Defeat Queen Bee before challenging Skeletron.
+			DeerclopsRequiresSkeletron: Defeat Skeletron before summoning Deerclops.
+			WallRequiresPreHardmodeBosses: Defeat your world's evil boss, Queen Bee, and Skeletron before starting Hardmode.
+			QueenSlimeRequiresHardmode: Defeat the Wall of Flesh before challenging Queen Slime.
+			TwinsRequiresQueenSlime: Defeat Queen Slime before summoning the Twins.
+			UnhallowedBarRequiresPlantera: Defeat Plantera before crafting Unhallowed Bars.
+			PrimeRequiresTwins: Defeat the Twins before summoning Skeletron Prime.
+			DestroyerRequiresTwinsAndPrime: Defeat the Twins and Skeletron Prime, then use 10 Souls of Fright to summon the Destroyer.
+			EmpressRequiresPlantera: Defeat Plantera before summoning the Empress of Light.
+			MechanicalRequiresHardmode: Defeat the Wall of Flesh before summoning the Twins.
+			PlanteraRequiresMechs: Defeat all three Mechanical Bosses before challenging Plantera.
+			GolemRequiresPlantera: Defeat Plantera before challenging Golem.
+			DukeRequiresPlantera: Defeat Plantera before summoning Duke Fishron.
+			CultistRequiresGolem: Defeat Golem before challenging the Lunatic Cultist.
+			MoonLordRequiresCultist: Defeat Golem and the Lunatic Cultist before challenging the Moon Lord.
 		}
 		Keybinds: {
 			VeinMine: {
@@ -55,6 +269,10 @@ Mods: {
 				VanillaWeaponDamageMultiplier: Vanilla weapon damage multiplier
 				VanillaArmorDefenseMultiplier: Vanilla armor defense multiplier
 			}
+			GodsOnlyWorldGenConfig: {
+				LegendaryMode: Legendary world challenge
+				LegendaryModeTooltip: Stronger vanilla bosses and enemies in newly generated worlds
+			}
 		}
 		Items: {
 			SovereignSigil: {
@@ -64,6 +282,133 @@ Mods: {
 			MarsCoreSigil: {
 				DisplayName: Mars Core Sigil
 				Tooltip: Summons the Redline Titan after the Hollow Sovereign has fallen
+			}
+			SovereignGreatblade: {
+				DisplayName: Sovereign Greatblade
+				Tooltip: A colossal direct-strike blade forged from three stages of the void arsenal
+			}
+			RedlineSlipcoil: {
+				DisplayName: Redline Slipcoil
+				Tooltip: Grants a fast dash and a small melee damage bonus
+			}
+			AetheriumCarapace: {
+				DisplayName: Aetherium Carapace
+				Tooltip: Strongly reduces knockback and incoming damage
+			}
+			CloudstepGreaves: {
+				DisplayName: Cloudstep Greaves
+				Tooltip: Improves running speed and rocket flight time
+			}
+			StarweftWings: {
+				DisplayName: Starweft Wings
+				Tooltip: Grants agile flight and extra wing time
+			}
+			AstralHostToken: {
+				DisplayName: Astral Host Token
+				Tooltip: Increases summon damage and maximum minions
+			}
+			GloamWispStaff: {
+				DisplayName: Gloam Wisp Staff
+				Tooltip: Summons a wisp that fires shadow-charged bolts at nearby foes
+			}
+			MeridianBeacon: {
+				DisplayName: Meridian Beacon
+				Tooltip: Starts the Meridian Prism event after the Moon Lord is defeated
+			}
+			MeridianFragment: {
+				DisplayName: Meridian Fragment
+				Tooltip: A shard left behind by a broken cosmic guardian
+			}
+			VoidSnailLure: {
+				DisplayName: Void Snail Lure
+				Tooltip: Use in the Void Depths while wearing a Void Diving Suit to call the Primordial Wyrm
+			}
+			StarforgedScale: {
+				DisplayName: Starforged Scale
+				Tooltip: A hardened scale shed by an ancient abyssal worm
+			}
+			VoidCore: {
+				DisplayName: Void Core
+				Tooltip: A heart of compressed darkness
+			}
+			WormTooth: {
+				DisplayName: Worm Tooth
+				Tooltip: A fang from the Primordial Wyrm
+			}
+			VoidEssence: {
+				DisplayName: Void Essence
+				Tooltip: Residue of the living abyss
+			}
+			VoidDivingSuit: {
+				DisplayName: Void Diving Suit
+				Tooltip: Protects against abyssal pressure and repels living darkness underwater
+			}
+			OceanStoneItem: {
+				DisplayName: Ocean Stone
+			}
+			MarianaStoneItem: {
+				DisplayName: Mariana Stone
+			}
+			AncientRuinBrickItem: {
+				DisplayName: Ancient Ruin Brick
+			}
+			VoidstoneItem: {
+				DisplayName: Voidstone
+			}
+			VoidDirtItem: {
+				DisplayName: Void Dirt
+			}
+			VoidGrassItem: {
+				DisplayName: Void Grass
+			}
+			GlowingCoralItem: {
+				DisplayName: Glowing Coral
+			}
+			VoidCrystalItem: {
+				DisplayName: Void Crystal
+			}
+			VoidGlowTreeItem: {
+				DisplayName: Void Tree
+			}
+			AbyssalTideLure: {
+				DisplayName: Abyssal Tide Lure
+				Tooltip: Calls the Abyssal Duke while in the Ocean Below
+			}
+			TrenchScale: {
+				DisplayName: Trench Scale
+				Tooltip: Armor shed by the Colossal Shark
+			}
+			AbyssalFang: {
+				DisplayName: Abyssal Fang
+				Tooltip: A blade made from a deep-ocean predator's tooth
+			}
+			StarforgedBroodcallerStaff: {
+				DisplayName: Starforged Broodcaller
+				Tooltip: Summons a broodling that hurls star-metal spears
+			}
+			StarforgedBroodcallerAccessory: {
+				DisplayName: Broodcaller Sigil
+				Tooltip: Increases summon damage by 12 percent and grants one minion slot
+			}
+			StarforgedGlaive: {
+				DisplayName: Starforged Glaive
+				Tooltip: A heavy true-melee weapon with a long, cleaving reach
+			}
+			StarforgedRecurve: {
+				DisplayName: Starforged Recurve
+				Tooltip: Fires your chosen arrows from a star-metal bow
+			}
+			StarforgedHeartguard: {
+				DisplayName: Starforged Heartguard
+				Tooltip: Grants 16 defense and 5 percent damage reduction
+			}
+			VoidforgedSigil: {
+				DisplayName: Voidforged Sigil
+				Tooltip: Calls the Threefold Engine, forged beyond the boundaries of the first universe
+			}
+			VoidforgedCore: {
+				DisplayName: Voidforged Core
+				Tooltip: A condensed law-fragment left by the defeated machine triarchy
 			}
 			AetheriumOre: {
 				DisplayName: Aetherium Ore
@@ -78,8 +423,13 @@ Mods: {
 			UnhallowedOre: {
 				DisplayName: Unhallowed Ore
 			}
+			UnhallowedBar: {
+				DisplayName: Unhallowed Bar
+				Tooltip: A rare Destroyer drop; crafting is unlocked after Plantera
+			}
 			HallowedOre: {
 				DisplayName: Hallowed Ore
+				Tooltip: Hallowed deposits appear after Plantera; refine four ore into a Hallowed Bar
 			}
 			VerdantHeart: {
 				DisplayName: Verdant Heart
@@ -105,6 +455,20 @@ Mods: {
 				DisplayName: Oath of the Final Blow
 				Tooltip: Increases true-melee damage by 20 percent
 			}
+			AetherheartCharm: {
+				DisplayName: Aetherheart Charm
+				Tooltip: Increases damage and critical strike chance, and grants life regeneration
+			}
+			AetherfallBeacon: {
+				DisplayName: Aetherfall Beacon
+				Tooltip: Starts the post-Moon Lord Aetherfall event
+			}
+			AetherfallBlockItem: {
+				DisplayName: Aetherfall Prism Block
+			}
+			AetherfallWallItem: {
+				DisplayName: Aetherfall Prism Wall
+			}
 		}
 		Tiles: {
 			SkyholdStoneTile: {
@@ -125,7 +489,14 @@ Mods: {
 			HallowedOreTile: {
 				MapEntry: Hallowed Ore
 			}
+			AetherfallPrismTile: {
+				MapEntry: Aetherfall Prism
+			}
+		}
+		Walls: {
+			AetherfallPrismWall: {
+				MapEntry: Aetherfall Prism Wall
+			}
 		}
 	}
 }
-

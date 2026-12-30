@@ -10,8 +10,10 @@ namespace GodsOnlyMod.Core
     public class GodsOnlyDrivePlayer : ModPlayer
     {
         public const int MaximumCharge = 100;
+        public const int BossSummonCooldownDuration = 1800;
         public int Charge { get; private set; }
         public int OverdriveTicks { get; private set; }
+        public int BossSummonCooldownTicks { get; private set; }
 
         public override void ProcessTriggers(TriggersSet triggersSet)
         {
@@ -31,6 +33,8 @@ namespace GodsOnlyMod.Core
         {
             if (OverdriveTicks > 0)
                 OverdriveTicks--;
+            if (BossSummonCooldownTicks > 0)
+                BossSummonCooldownTicks--;
 
             if (Main.GameUpdateCount % 30 != 0)
                 return;
@@ -71,6 +75,7 @@ namespace GodsOnlyMod.Core
             GodsOnlyDrivePlayer clone = (GodsOnlyDrivePlayer)targetCopy;
             clone.Charge = Charge;
             clone.OverdriveTicks = OverdriveTicks;
+            clone.BossSummonCooldownTicks = BossSummonCooldownTicks;
         }
 
         public override void SendClientChanges(ModPlayer clientPlayer)
@@ -79,7 +84,7 @@ namespace GodsOnlyMod.Core
                 return;
 
             GodsOnlyDrivePlayer clone = (GodsOnlyDrivePlayer)clientPlayer;
-            if (clone.Charge != Charge || clone.OverdriveTicks != OverdriveTicks)
+            if (clone.Charge != Charge || clone.OverdriveTicks != OverdriveTicks || clone.BossSummonCooldownTicks != BossSummonCooldownTicks)
                 SyncDriveState();
         }
 
@@ -93,6 +98,7 @@ namespace GodsOnlyMod.Core
         {
             Charge = 0;
             OverdriveTicks = 0;
+            BossSummonCooldownTicks = 0;
         }
 
         private bool HasNearbyBoss()
@@ -123,6 +129,7 @@ namespace GodsOnlyMod.Core
             packet.Write((byte)Player.whoAmI);
             packet.Write((byte)Charge);
             packet.Write((short)OverdriveTicks);
+            packet.Write((short)BossSummonCooldownTicks);
             packet.Send(toWho, ignoreClient);
         }
 
@@ -130,6 +137,9 @@ namespace GodsOnlyMod.Core
         {
             Charge = Utils.Clamp((int)reader.ReadByte(), 0, MaximumCharge);
             OverdriveTicks = Utils.Clamp((int)reader.ReadInt16(), 0, 300);
+            BossSummonCooldownTicks = Utils.Clamp((int)reader.ReadInt16(), 0, BossSummonCooldownDuration);
         }
+
+        public void StartBossSummonCooldown() => BossSummonCooldownTicks = BossSummonCooldownDuration;
     }
 }

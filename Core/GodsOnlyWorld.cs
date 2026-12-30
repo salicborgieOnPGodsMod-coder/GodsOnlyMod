@@ -11,12 +11,16 @@ namespace GodsOnlyMod.Core
 	{
 		public static bool DownedHollowSovereign { get; set; }
 		public static bool DownedRedlineTitan { get; set; }
+		public static bool DownedStarforgedWorm { get; set; }
+		public static bool LegendaryWorld { get; set; }
 		public static bool SkyOresSpawned { get; set; }
 
 		public override void OnWorldLoad()
 		{
 			DownedHollowSovereign = false;
 			DownedRedlineTitan = false;
+			DownedStarforgedWorm = false;
+			LegendaryWorld = false;
 			SkyOresSpawned = false;
 		}
 
@@ -24,7 +28,14 @@ namespace GodsOnlyMod.Core
 		{
 			DownedHollowSovereign = false;
 			DownedRedlineTitan = false;
+			DownedStarforgedWorm = false;
+			LegendaryWorld = false;
 			SkyOresSpawned = false;
+		}
+
+		public override void PostWorldGen()
+		{
+			LegendaryWorld = ModContent.GetInstance<GodsOnlyWorldGenConfig>().LegendaryMode;
 		}
 
 		public override void SaveWorldData(TagCompound tag)
@@ -33,6 +44,10 @@ namespace GodsOnlyMod.Core
 				tag["DownedHollowSovereign"] = true;
 			if (DownedRedlineTitan)
 				tag["DownedRedlineTitan"] = true;
+			if (DownedStarforgedWorm)
+				tag["DownedStarforgedWorm"] = true;
+			if (LegendaryWorld)
+				tag["LegendaryWorld"] = true;
 			if (SkyOresSpawned)
 				tag["SkyOresSpawned"] = true;
 		}
@@ -41,6 +56,8 @@ namespace GodsOnlyMod.Core
 		{
 			DownedHollowSovereign = tag.ContainsKey("DownedHollowSovereign") && tag.GetBool("DownedHollowSovereign");
 			DownedRedlineTitan = tag.ContainsKey("DownedRedlineTitan") && tag.GetBool("DownedRedlineTitan");
+			DownedStarforgedWorm = tag.ContainsKey("DownedStarforgedWorm") && tag.GetBool("DownedStarforgedWorm");
+			LegendaryWorld = tag.ContainsKey("LegendaryWorld") && tag.GetBool("LegendaryWorld");
 			SkyOresSpawned = tag.ContainsKey("SkyOresSpawned") && tag.GetBool("SkyOresSpawned");
 		}
 
@@ -48,6 +65,8 @@ namespace GodsOnlyMod.Core
 		{
 			writer.Write(DownedHollowSovereign);
 			writer.Write(DownedRedlineTitan);
+			writer.Write(DownedStarforgedWorm);
+			writer.Write(LegendaryWorld);
 			writer.Write(SkyOresSpawned);
 		}
 
@@ -55,6 +74,8 @@ namespace GodsOnlyMod.Core
 		{
 			DownedHollowSovereign = reader.ReadBoolean();
 			DownedRedlineTitan = reader.ReadBoolean();
+			DownedStarforgedWorm = reader.ReadBoolean();
+			LegendaryWorld = reader.ReadBoolean();
 			SkyOresSpawned = reader.ReadBoolean();
 		}
 
