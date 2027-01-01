@@ -3,6 +3,14 @@
 
 Mods: {
 	GodsOnlyMod: {
+		DamageClasses: {
+			TrueMelee: {
+				DisplayName: True Melee
+			}
+			Celestia: {
+				DisplayName: Celestia
+			}
+		}
 		NPCs: {
 			TheHollowSovereign: {
 				DisplayName: The Hollow Sovereign
@@ -151,7 +159,7 @@ Mods: {
 			}
 			MeridianPrismAchievement: {
 				FriendlyName: Break the Meridian
-				Description: Break the Meridian Prism's shield and defeat its core
+				Description: "Break the Meridian Prism's shield and defeat its core"
 			}
 			StarforgedWormAchievement: {
 				FriendlyName: The Long Descent
@@ -174,12 +182,12 @@ Mods: {
 			AetherfallScout: "An Aetherfall raider drawn to the beacon's signal. It circles its prey before launching tracking shards."
 			AetherfallSentinel: "The event's guardian protects the rift with measured volleys. Its defeat clears the way for the Sovereign."
 			AetherfallSovereign: "A monarch from beyond the rift. Its sweeping shard patterns grow fiercer as its crown fractures."
-			VanillaKingSlime: "The earliest crown to challenge a new hero. The Gods Only order begins its formal trials here."
-			VanillaEye: "A night-born watcher. The order requires it to fall before the world's evil can be challenged."
-			VanillaEvil: "The world's evil awakens only after the Eye is defeated; its defeat opens the path to the jungle and dungeon trials."
-			VanillaQueenBee: "The jungle's queen guards the route to Skeletron and the coming underworld trial."
-			VanillaSkeletron: "The dungeon's guardian must fall before the frozen giant and the Wall of Flesh."
-			VanillaDeerclops: "The cold giant is a later pre-Hardmode test, encountered after Skeletron."
+				VanillaKingSlime: "The earliest crown to challenge a new hero. The Gods Only order begins its formal trials here."
+				VanillaEye: "A night-born watcher. The order requires it to fall before the world's evil can be challenged."
+				VanillaEvil: "The world's evil awakens only after the Eye is defeated; its defeat opens the path to the jungle and dungeon trials."
+				VanillaQueenBee: "The jungle's queen guards the route to Skeletron and the coming underworld trial."
+				VanillaSkeletron: "The dungeon's guardian must fall before the frozen giant and the Wall of Flesh."
+				VanillaDeerclops: "The cold giant is a later pre-Hardmode test, encountered after Skeletron."
 			VanillaWall: "The final pre-Hardmode trial. Its defeat transforms the world and unlocks Hardmode."
 			VanillaMechs: "The Twins follow Queen Slime, Skeletron Prime follows the Twins, and the Destroyer is the final mechanical trial, summoned with Souls of Fright."
 			VanillaQueenSlime: "The Hallow's gelatinous champion is the first Hardmode gate before the mechanical sequence begins."
@@ -229,11 +237,11 @@ Mods: {
 			AetherfallSentinel: The Aetherfall Sentinel rises to guard the rift!
 			AetherfallSovereign: The Aetherfall Sovereign descends through the breach!
 			EyeRequiresSlimeKing: Defeat King Slime before summoning the Eye of Cthulhu.
-			EvilRequiresEye: Defeat the Eye of Cthulhu before summoning your world's evil boss.
-			QueenBeeRequiresEvil: Defeat your world's evil boss before summoning Queen Bee.
+			EvilRequiresEye: "Defeat the Eye of Cthulhu before summoning your world's evil boss."
+			QueenBeeRequiresEvil: "Defeat your world's evil boss before summoning Queen Bee."
 			SkeletronRequiresQueenBee: Defeat Queen Bee before challenging Skeletron.
 			DeerclopsRequiresSkeletron: Defeat Skeletron before summoning Deerclops.
-			WallRequiresPreHardmodeBosses: Defeat your world's evil boss, Queen Bee, and Skeletron before starting Hardmode.
+			WallRequiresPreHardmodeBosses: "Defeat your world's evil boss, Queen Bee, and Skeletron before starting Hardmode."
 			QueenSlimeRequiresHardmode: Defeat the Wall of Flesh before challenging Queen Slime.
 			TwinsRequiresQueenSlime: Defeat Queen Slime before summoning the Twins.
 			UnhallowedBarRequiresPlantera: Defeat Plantera before crafting Unhallowed Bars.
@@ -268,6 +276,8 @@ Mods: {
 				VanillaEnemyStatMultiplier: Vanilla enemy stat multiplier
 				VanillaWeaponDamageMultiplier: Vanilla weapon damage multiplier
 				VanillaArmorDefenseMultiplier: Vanilla armor defense multiplier
+				ModdedStarterItems: Modded Starter Cache items
+				ModdedStarterItemsTooltip: Semicolon-separated ModName:ItemInternalName:Count entries; invalid or unavailable entries are logged and skipped
 			}
 			GodsOnlyWorldGenConfig: {
 				LegendaryMode: Legendary world challenge
@@ -380,7 +390,7 @@ Mods: {
 			}
 			AbyssalFang: {
 				DisplayName: Abyssal Fang
-				Tooltip: A blade made from a deep-ocean predator's tooth
+				Tooltip: "A blade made from a deep-ocean predator's tooth"
 			}
 			StarforgedBroodcallerStaff: {
 				DisplayName: Starforged Broodcaller
@@ -418,7 +428,11 @@ Mods: {
 			}
 			AetheriumBlade: {
 				DisplayName: Aetherium Blade
-				Tooltip: A blade forged from a skyhold's luminous ore
+				Tooltip: "A blade forged from a skyhold's luminous ore"
+			}
+			CelestiaStarblade: {
+				DisplayName: "[c/BA8CFF:Celestia] [c/F0E9FF:Starblade]"
+				Tooltip: "[c/BA8CFF:Hybrid weapon] [c/E9E1FF:Its direct strike and star shards scale with melee and magic power.]"
 			}
 			UnhallowedOre: {
 				DisplayName: Unhallowed Ore
@@ -437,11 +451,11 @@ Mods: {
 			}
 			StarterCache: {
 				DisplayName: Starter Cache
-				Tooltip: Right-click to open for basic supplies
+				Tooltip: "Open for optional modded supplies; configure extra drops in the mod settings"
 			}
 			CopilotNoxanStarterBag: {
-				DisplayName: Copilot and Noxan's Grand Starter Bag
-				Tooltip: A one-time welcome gift with supplies for your first journey
+				DisplayName: "Copilot and Noxan's Grand Starter Bag"
+				Tooltip: Contains 12 guaranteed vanilla supplies for starting a world
 			}
 			VerdantFang: {
 				DisplayName: Verdant Fang
@@ -500,3 +514,5 @@ Mods: {
 		}
 	}
 }
+}
+

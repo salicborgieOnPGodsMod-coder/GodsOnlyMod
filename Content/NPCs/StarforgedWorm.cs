@@ -21,7 +21,7 @@ namespace GodsOnlyMod.Content.NPCs
         public override void SetDefaults()
         {
             if (!IsBrood)
-                Music = MusicLoader.GetMusicSlot(ModLoader.GetMod("GodsOnlyMusic"), "Sounds/Music/EndlessGod");
+                Music = OptionalModMusic.GetTrack("Sounds/Music/EndlessGod");
 
             NPC.width = IsBrood ? 54 : 86;
             NPC.height = IsBrood ? 54 : 86;

@@ -1,1 +1,16 @@
-This description will show up on the steam page, check out https://steamcommunity.com/comment/Guide/formattinghelp.
+[h1][color=#B78BFF]GODS ONLY EXPANSION MOD[/color][/h1]
+[color=#D8C9FF]A fan-made Terraria content mod for players who want a challenging journey through the Void, celestial frontiers, and original endgame encounters.[/color]
+
+[color=#BA8CFF][b]BOSSES & EVENTS[/b][/color]
+Face custom encounters such as The Hollow Sovereign, Redline Titan, the Starforged Worm, the Voidforged Triarchy, and the Aetherfall Sovereign. Take on event enemies, learn each boss's attack patterns, and earn progression materials from the fights. Bosses retain their established identities and order as this project grows.
+
+[color=#BA8CFF][b]WORLDS & EXPLORATION[/b][/color]
+Explore the post-Moon Lord Void Depths, the Mariana ocean region, and the Aetherfall content. New hostile creatures, regions, materials, and crafting stations give exploration a purpose beyond the next boss arena.
+
+[color=#BA8CFF][b]GEAR & CUSTOMIZATION[/b][/color]
+Craft original weapons, accessories, and materials. The mod includes dedicated True Melee and Celestia damage classes, plus optional configuration for vanilla boss and enemy difficulty, appearance, weapon damage, and armor defense.
+
+[color=#BA8CFF][b]COMPATIBILITY[/b][/color]
+GodsOnlyMusic is an optional soundtrack companion. GodsOnlyMod does not require TerrariaGods or its music mod; compatible integrations can be enabled separately. The content mod can be played without those add-ons.
+
+This is an independently developed fan project, not an official Terraria release. Planned content is added over time; the description does not promise unfinished roadmap features as completed.

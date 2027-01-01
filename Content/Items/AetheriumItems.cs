@@ -2,6 +2,7 @@ using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
 using GodsOnlyMod.Content.Tiles;
+using GodsOnlyMod.Core;
 
 namespace GodsOnlyMod.Content.Items
 {
@@ -18,7 +19,11 @@ namespace GodsOnlyMod.Content.Items
 
     public class AetheriumBar : ModItem
     {
-        public override void SetDefaults()
+        
+        
+            public override string Texture => "GodsOnlyMod/Content/Items/AetheriumBar";
+
+            public override void SetDefaults()
         {
             Item.width = 24;
             Item.height = 18;
@@ -43,7 +48,7 @@ namespace GodsOnlyMod.Content.Items
             Item.width = 64;
             Item.height = 64;
             Item.damage = 180;
-            Item.DamageType = DamageClass.Melee;
+            Item.DamageType = ModContent.GetInstance<TrueMeleeDamageClass>();
             Item.knockBack = 8f;
             Item.useStyle = ItemUseStyleID.Swing;
             Item.useTime = 20;

@@ -48,6 +48,9 @@ namespace GodsOnlyMod.Core
         [Terraria.ModLoader.Config.Range(0.5f, 3f)]
         public float VanillaArmorDefenseMultiplier { get; set; }
 
+        [DefaultValue("")]
+        public string ModdedStarterItems { get; set; }
+
         public float DifficultyMultiplier => Difficulty switch
         {
             GodsOnlyDifficulty.Explorer => 0.7f,

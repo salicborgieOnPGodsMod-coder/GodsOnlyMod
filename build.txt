@@ -1,6 +1,6 @@
-displayName = Gods Only Mod
+displayName = OnP: Gods Only Expansion Mod
 author = join Github salicborgieOnPGodsMod
-version = 0.3.6.7
-modReferences = GodsOnlyMusic
-sortAfter = GodsOnlyMusic
-description = An original Terraria overhaul with void bosses, skyhold planetoids, vanilla rebalancing, original endgame gear, and quality-of-life features.
+version = 1.0.5.9
+weakReferences = GodsOnlyMusic, TerrariaGodsMod, TerrariaGodsMusic
+sortAfter = GodsOnlyMusic, TerrariaGodsMod, TerrariaGodsMusic
+description = [c/B78BFF:VOID] and [c/8EDBFF:CELESTIAL] progression: custom bosses, Aetherfall, new biomes, weapons, accessories, and optional vanilla balance changes.

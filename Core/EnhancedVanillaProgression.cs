@@ -36,22 +36,6 @@ namespace GodsOnlyMod.Core
     /// </summary>
     public class EnhancedBossDifficulty : GlobalNPC
     {
-        private float difficultyMultiplier = 1f;
-
-        public override void SetDefaults(NPC npc)
-        {
-            if (!NPC.downedBoss1 && npc.type == NPCID.EyeofCthulhu)
-            {
-                // Boss difficulty increases based on player progression
-                int playerCount = 0;
-                for (int i = 0; i < Main.maxPlayers; i++)
-                    if (Main.player[i].active)
-                        playerCount++;
-
-                difficultyMultiplier = 1f + (playerCount - 1) * 0.3f;
-            }
-        }
-
         public override void ModifyNPCLoot(NPC npc, NPCLoot npcLoot)
         {
             // Increased boss loot drops
@@ -96,52 +80,11 @@ namespace GodsOnlyMod.Core
     {
         public override void SetDefaults(NPC npc)
         {
-            if (!npc.boss)
-                return;
-
-            // Scale boss stats based on progression
-            float healthMultiplier = 1f;
-            float damageMultiplier = 1f;
-            float defenseMultiplier = 1f;
-
-            // Sky boss adjustments
             if (NPC.downedPlantBoss && npc.type == NPCID.WyvernHead)
             {
-                healthMultiplier = 1.25f;
-                damageMultiplier = 1.15f;
+                npc.lifeMax = (int)(npc.lifeMax * 1.25f);
+                npc.damage = (int)(npc.damage * 1.15f);
             }
-
-            // Hardmode boss scaling
-            if (Main.hardMode && npc.type == NPCID.SkeletronPrime)
-            {
-                healthMultiplier = 1.3f;
-                damageMultiplier = 1.2f;
-                defenseMultiplier = 1.15f;
-            }
-
-            if (Main.hardMode && npc.type == NPCID.TheDestroyer)
-            {
-                healthMultiplier = 1.25f;
-                damageMultiplier = 1.18f;
-            }
-
-            if (Main.hardMode && npc.type == NPCID.Spazmatism)
-            {
-                healthMultiplier = 1.25f;
-                damageMultiplier = 1.18f;
-            }
-
-            // Moon Lord scaling
-            if (NPC.downedPlantBoss && npc.type == NPCID.MoonLordCore)
-            {
-                healthMultiplier = 1.4f;
-                damageMultiplier = 1.3f;
-                defenseMultiplier = 1.2f;
-            }
-
-            npc.lifeMax = (int)(npc.lifeMax * healthMultiplier);
-            npc.damage = (int)(npc.damage * damageMultiplier);
-            npc.defense = (int)(npc.defense * defenseMultiplier);
         }
     }
 

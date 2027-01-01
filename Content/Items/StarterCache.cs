@@ -1,7 +1,10 @@
+using System;
+using System.Globalization;
 using Terraria;
 using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;
 using Terraria.ModLoader;
+using GodsOnlyMod.Core;
 
 namespace GodsOnlyMod.Content.Items
 {
@@ -27,16 +30,52 @@ namespace GodsOnlyMod.Content.Items
 
         public override void ModifyItemLoot(ItemLoot itemLoot)
         {
-            itemLoot.Add(ItemDropRule.Common(ItemID.Wood, 1, 100, 100));
-            itemLoot.Add(ItemDropRule.Common(ItemID.StoneBlock, 1, 100, 100));
-            itemLoot.Add(ItemDropRule.Common(ItemID.Torch, 1, 30, 30));
-            itemLoot.Add(ItemDropRule.Common(ItemID.Rope, 1, 100, 100));
-            itemLoot.Add(ItemDropRule.Common(ItemID.HealingPotion, 1, 5, 5));
-            itemLoot.Add(ItemDropRule.Common(ItemID.RecallPotion, 1, 3, 3));
-            itemLoot.Add(ItemDropRule.Common(ItemID.Gel, 1, 25, 25));
-            itemLoot.Add(ItemDropRule.Common(ItemID.Bomb, 1, 5, 5));
-            itemLoot.Add(ItemDropRule.Common(ItemID.CopperPickaxe, 1));
-            itemLoot.Add(ItemDropRule.Common(ItemID.IronBroadsword, 1));
+            AddOptionalItem(itemLoot, "CalamityMod", "WulfrumScrap", 25);
+            AddOptionalItem(itemLoot, "ThoriumMod", "ThoriumOre", 10);
+            AddOptionalItem(itemLoot, "MagicStorage", "StorageHeart", 1);
+            AddOptionalItem(itemLoot, "MagicStorage", "StorageUnit", 4);
+            AddConfiguredItems(itemLoot);
+        }
+
+        private static void AddOptionalItem(ItemLoot itemLoot, string modName, string itemName, int stack)
+        {
+            if (ModLoader.TryGetMod(modName, out Mod mod) && mod.TryFind<ModItem>(itemName, out ModItem item))
+                itemLoot.Add(ItemDropRule.Common(item.Type, 1, stack, stack));
+        }
+
+        private void AddConfiguredItems(ItemLoot itemLoot)
+        {
+            string configuredEntries = ModContent.GetInstance<GodsOnlyConfig>().ModdedStarterItems;
+            foreach (string entry in configuredEntries.Split(';', StringSplitOptions.RemoveEmptyEntries))
+            {
+                string[] fields = entry.Split(':');
+                if (fields.Length != 3
+                    || string.IsNullOrWhiteSpace(fields[0])
+                    || string.IsNullOrWhiteSpace(fields[1])
+                    || !int.TryParse(fields[2], NumberStyles.None, CultureInfo.InvariantCulture, out int stack)
+                    || stack < 1
+                    || stack > 9999)
+                {
+                    Mod.Logger.Warn($"Ignoring invalid Starter Cache entry '{entry}'. Expected ModName:ItemInternalName:Count with a count from 1 to 9999.");
+                    continue;
+                }
+
+                string modName = fields[0].Trim();
+                string itemName = fields[1].Trim();
+                if (!ModLoader.TryGetMod(modName, out Mod mod))
+                {
+                    Mod.Logger.Warn($"Starter Cache entry '{entry}' was skipped because mod '{modName}' is not enabled.");
+                    continue;
+                }
+
+                if (!mod.TryFind<ModItem>(itemName, out ModItem item))
+                {
+                    Mod.Logger.Warn($"Starter Cache entry '{entry}' was skipped because item '{itemName}' was not found in mod '{modName}'.");
+                    continue;
+                }
+
+                itemLoot.Add(ItemDropRule.Common(item.Type, 1, stack, stack));
+            }
         }
 
         public override void AddRecipes()

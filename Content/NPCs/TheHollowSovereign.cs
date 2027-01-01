@@ -18,7 +18,7 @@ namespace GodsOnlyMod.Content.NPCs
 
         public override void SetDefaults()
         {
-            Music = MusicLoader.GetMusicSlot(ModLoader.GetMod("GodsOnlyMusic"), "Sounds/Music/EndlessGod");
+            Music = OptionalModMusic.GetTrack("Sounds/Music/EndlessGod");
             NPC.width = 160;
             NPC.height = 160;
             NPC.damage = 140;

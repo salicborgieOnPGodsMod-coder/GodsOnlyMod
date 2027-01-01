@@ -70,7 +70,7 @@ namespace GodsOnlyMod.Core
 
     public class OceanBelowBiome : ModBiome
     {
-        public override int Music => MusicLoader.GetMusicSlot(ModLoader.GetMod("GodsOnlyMusic"), "Sounds/Music/VoidforgedTriarchy");
+        public override int Music => OptionalModMusic.GetTrack("Sounds/Music/VoidforgedTriarchy");
         public override SceneEffectPriority Priority => SceneEffectPriority.BiomeLow;
         public override string BackgroundPath => "GodsOnlyMod/Backgrounds/OceanBelowBestiary";
         public override string MapBackground => "GodsOnlyMod/Backgrounds/OceanBelowMap";
@@ -81,7 +81,7 @@ namespace GodsOnlyMod.Core
 
     public class MarianaTrenchBiome : ModBiome
     {
-        public override int Music => MusicLoader.GetMusicSlot(ModLoader.GetMod("GodsOnlyMusic"), "Sounds/Music/VoidforgedTriarchy");
+        public override int Music => OptionalModMusic.GetTrack("Sounds/Music/VoidforgedTriarchy");
         public override SceneEffectPriority Priority => SceneEffectPriority.BiomeLow;
         public override string BackgroundPath => "GodsOnlyMod/Backgrounds/MarianaBestiary";
         public override string MapBackground => "GodsOnlyMod/Backgrounds/MarianaMap";
@@ -92,7 +92,7 @@ namespace GodsOnlyMod.Core
 
     public class VoidDepthsBiome : ModBiome
     {
-        public override int Music => MusicLoader.GetMusicSlot(ModLoader.GetMod("GodsOnlyMusic"), "Sounds/Music/EndlessGod");
+        public override int Music => OptionalModMusic.GetTrack("Sounds/Music/EndlessGod");
         public override SceneEffectPriority Priority => SceneEffectPriority.BiomeHigh;
         public override string BackgroundPath => "GodsOnlyMod/Backgrounds/VoidDepthsBestiary";
         public override string MapBackground => "GodsOnlyMod/Backgrounds/VoidDepthsMap";

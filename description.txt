@@ -1,1 +1,12 @@
-Modify this file with a description of your mod.
+[c/B78BFF:Gods Only Expansion Mod]
+
+[c/D8C9FF:Enter a growing original Terraria progression built around the Void, celestial forces, and dangerous endgame events.]
+
+[c/BA8CFF:FEATURES]
+- Original boss encounters including The Hollow Sovereign, Redline Titan, the Starforged Worm, the Voidforged Triarchy, and Aetherfall's final adversary.
+- Custom events, hostile enemies, ocean and Void regions, and exploration rewards.
+- New weapons, accessories, materials, crafting paths, and dedicated True Melee and Celestia damage classes.
+- Optional vanilla enemy, boss, weapon, and armor adjustments through the mod configuration.
+- Optional GodsOnlyMusic soundtrack support; the expansion does not require the separate music mod or TerrariaGods.
+
+This fan-made project is independent from Terraria and is not an official release. Content is being expanded in progression-focused updates.

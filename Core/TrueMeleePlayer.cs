@@ -16,7 +16,7 @@ namespace GodsOnlyMod.Core
         public override void ModifyHitNPC(NPC target, ref NPC.HitModifiers modifiers)
         {
             Item weapon = Player.HeldItem;
-            if (weapon.damage <= 0 || weapon.DamageType != DamageClass.MeleeNoSpeed || weapon.noMelee || weapon.shoot != ProjectileID.None)
+            if (weapon.damage <= 0 || weapon.DamageType != ModContent.GetInstance<TrueMeleeDamageClass>() || weapon.noMelee || weapon.shoot != ProjectileID.None)
                 return;
 
             modifiers.SourceDamage *= 1.15f + TrueMeleeDamageBonus;

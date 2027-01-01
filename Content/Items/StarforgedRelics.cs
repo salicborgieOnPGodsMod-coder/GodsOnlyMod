@@ -2,6 +2,7 @@ using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
 using GodsOnlyMod.Content.Projectiles;
+using GodsOnlyMod.Core;
 
 namespace GodsOnlyMod.Content.Items
 {
@@ -116,7 +117,7 @@ namespace GodsOnlyMod.Content.Items
             Item.height = 108;
             Item.scale = 1.1f;
             Item.damage = 880;
-            Item.DamageType = DamageClass.MeleeNoSpeed;
+            Item.DamageType = ModContent.GetInstance<TrueMeleeDamageClass>();
             Item.knockBack = 14f;
             Item.useStyle = ItemUseStyleID.Swing;
             Item.useTime = 38;

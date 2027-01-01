@@ -25,7 +25,7 @@ namespace GodsOnlyMod.Content.Items
             Item.width = 58;
             Item.height = 58;
             Item.damage = 480;
-            Item.DamageType = DamageClass.MeleeNoSpeed;
+            Item.DamageType = ModContent.GetInstance<TrueMeleeDamageClass>();
             Item.knockBack = 9f;
             Item.useStyle = ItemUseStyleID.Swing;
             Item.useTime = 24;

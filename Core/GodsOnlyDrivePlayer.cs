@@ -94,13 +94,6 @@ namespace GodsOnlyMod.Core
                 SendDrivePacket(toWho, fromWho);
         }
 
-        public override void LoadData(Terraria.ModLoader.IO.TagCompound tag)
-        {
-            Charge = 0;
-            OverdriveTicks = 0;
-            BossSummonCooldownTicks = 0;
-        }
-
         private bool HasNearbyBoss()
         {
             for (int i = 0; i < Main.maxNPCs; i++)

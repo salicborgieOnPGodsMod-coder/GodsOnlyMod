@@ -166,7 +166,7 @@ namespace GodsOnlyMod.Content.NPCs
             NPC.npcSlots = 12f;
             NPC.netAlways = true;
             NPC.value = Item.buyPrice(gold: 80);
-            Music = MusicLoader.GetMusicSlot(ModLoader.GetMod("GodsOnlyMusic"), "Sounds/Music/EndlessGod");
+            Music = OptionalModMusic.GetTrack("Sounds/Music/EndlessGod");
         }
 
         public override void AI()

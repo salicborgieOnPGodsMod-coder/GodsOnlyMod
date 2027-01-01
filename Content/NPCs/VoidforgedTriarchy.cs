@@ -33,7 +33,7 @@ namespace GodsOnlyMod.Content.NPCs
             NPC.aiStyle = -1;
             NPC.netAlways = true;
             NPC.scale = MachineScale;
-            Music = MusicLoader.GetMusicSlot(ModLoader.GetMod("GodsOnlyMusic"), "Sounds/Music/VoidforgedTriarchy");
+            Music = OptionalModMusic.GetTrack("Sounds/Music/VoidforgedTriarchy");
         }
 
         public override void AI()

@@ -7,9 +7,13 @@
 	<PropertyGroup>
 		
 	</PropertyGroup>
+	<ItemGroup>
+	  <AdditionalFiles Remove="Content\Items\AetheriumBar.png" />
+	</ItemGroup>
 
 	<!-- References -->
 	<ItemGroup>
+	  <Folder Include="Content\NPCs\Bosses\CosmicMechsPNGs\" />
 	  <Folder Include="Content\Walls\" />
 	</ItemGroup>
 	<ItemGroup>

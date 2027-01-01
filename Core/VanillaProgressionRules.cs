@@ -113,8 +113,9 @@ namespace GodsOnlyMod.Core
                 case NPCID.TheDestroyerTail:
                 case NPCID.Probe:
                     lifeMultiplier = 4.5f;
-                    damageMultiplier = 4f;
-                    defenseMultiplier = 3.5f;
+                    damageMultiplier = 3.2f;
+                    defenseMultiplier = 2f;
+                    npc.takenDamageMultiplier *= 0.8f;
                     break;
             }
 
@@ -191,9 +192,6 @@ namespace GodsOnlyMod.Core
 
             if (npc.type == NPCID.Plantera)
                 npcLoot.Add(ItemDropRule.Common(ItemID.HallowedBar, 1, 15, 20));
-
-            if (npc.type == NPCID.TheDestroyer)
-                npcLoot.Add(ItemDropRule.ByCondition(new Conditions.DownedPlantera(), ModContent.ItemType<UnhallowedBar>(), 167));
         }
 
         private static bool BlockBossSpawn(NPC npc, string localizationKey)
@@ -299,6 +297,9 @@ namespace GodsOnlyMod.Core
         {
             if (item.type == ItemID.DestroyerBossBag || item.type == ItemID.TwinsBossBag || item.type == ItemID.SkeletronPrimeBossBag)
                 itemLoot.RemoveWhere(rule => rule is CommonDrop drop && drop.itemId == ItemID.HallowedBar);
+
+            if (item.type == ItemID.DestroyerBossBag)
+                itemLoot.Add(ItemDropRule.Common(ModContent.ItemType<UnhallowedBar>(), 167));
         }
 
         public override bool CanUseItem(Item item, Player player)
