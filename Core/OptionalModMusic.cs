@@ -6,10 +6,7 @@ namespace GodsOnlyMod.Core
     {
         public static int GetTrack(string musicPath)
         {
-            if (!ModLoader.TryGetMod("GodsOnlyMusic", out Mod musicMod))
-                return 0;
-
-            return MusicLoader.GetMusicSlot(musicMod, musicPath);
+            return MusicLoader.GetMusicSlot(ModContent.GetInstance<GodsOnlyMod>(), musicPath);
         }
     }
 }

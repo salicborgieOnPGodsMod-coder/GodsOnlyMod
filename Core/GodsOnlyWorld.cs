@@ -12,6 +12,10 @@ namespace GodsOnlyMod.Core
 		public static bool DownedHollowSovereign { get; set; }
 		public static bool DownedRedlineTitan { get; set; }
 		public static bool DownedStarforgedWorm { get; set; }
+		public static bool DownedTumiriz { get; set; }
+		public static bool DownedTomiris { get; set; }
+		public static bool DownedThumatoz { get; set; }
+		public static bool DownedThariz { get; set; }
 		public static bool LegendaryWorld { get; set; }
 		public static bool SkyOresSpawned { get; set; }
 
@@ -20,6 +24,10 @@ namespace GodsOnlyMod.Core
 			DownedHollowSovereign = false;
 			DownedRedlineTitan = false;
 			DownedStarforgedWorm = false;
+			DownedTumiriz = false;
+			DownedTomiris = false;
+			DownedThumatoz = false;
+			DownedThariz = false;
 			LegendaryWorld = false;
 			SkyOresSpawned = false;
 		}
@@ -29,6 +37,10 @@ namespace GodsOnlyMod.Core
 			DownedHollowSovereign = false;
 			DownedRedlineTitan = false;
 			DownedStarforgedWorm = false;
+			DownedTumiriz = false;
+			DownedTomiris = false;
+			DownedThumatoz = false;
+			DownedThariz = false;
 			LegendaryWorld = false;
 			SkyOresSpawned = false;
 		}
@@ -46,6 +58,14 @@ namespace GodsOnlyMod.Core
 				tag["DownedRedlineTitan"] = true;
 			if (DownedStarforgedWorm)
 				tag["DownedStarforgedWorm"] = true;
+			if (DownedTumiriz)
+				tag["DownedTumiriz"] = true;
+			if (DownedTomiris)
+				tag["DownedTomiris"] = true;
+			if (DownedThumatoz)
+				tag["DownedThumatoz"] = true;
+			if (DownedThariz)
+				tag["DownedThariz"] = true;
 			if (LegendaryWorld)
 				tag["LegendaryWorld"] = true;
 			if (SkyOresSpawned)
@@ -57,6 +77,10 @@ namespace GodsOnlyMod.Core
 			DownedHollowSovereign = tag.ContainsKey("DownedHollowSovereign") && tag.GetBool("DownedHollowSovereign");
 			DownedRedlineTitan = tag.ContainsKey("DownedRedlineTitan") && tag.GetBool("DownedRedlineTitan");
 			DownedStarforgedWorm = tag.ContainsKey("DownedStarforgedWorm") && tag.GetBool("DownedStarforgedWorm");
+			DownedTumiriz = tag.ContainsKey("DownedTumiriz") && tag.GetBool("DownedTumiriz");
+			DownedTomiris = tag.ContainsKey("DownedTomiris") && tag.GetBool("DownedTomiris");
+			DownedThumatoz = tag.ContainsKey("DownedThumatoz") && tag.GetBool("DownedThumatoz");
+			DownedThariz = tag.ContainsKey("DownedThariz") && tag.GetBool("DownedThariz");
 			LegendaryWorld = tag.ContainsKey("LegendaryWorld") && tag.GetBool("LegendaryWorld");
 			SkyOresSpawned = tag.ContainsKey("SkyOresSpawned") && tag.GetBool("SkyOresSpawned");
 		}
@@ -66,6 +90,10 @@ namespace GodsOnlyMod.Core
 			writer.Write(DownedHollowSovereign);
 			writer.Write(DownedRedlineTitan);
 			writer.Write(DownedStarforgedWorm);
+			writer.Write(DownedTumiriz);
+			writer.Write(DownedTomiris);
+			writer.Write(DownedThumatoz);
+			writer.Write(DownedThariz);
 			writer.Write(LegendaryWorld);
 			writer.Write(SkyOresSpawned);
 		}
@@ -75,6 +103,10 @@ namespace GodsOnlyMod.Core
 			DownedHollowSovereign = reader.ReadBoolean();
 			DownedRedlineTitan = reader.ReadBoolean();
 			DownedStarforgedWorm = reader.ReadBoolean();
+			DownedTumiriz = reader.ReadBoolean();
+			DownedTomiris = reader.ReadBoolean();
+			DownedThumatoz = reader.ReadBoolean();
+			DownedThariz = reader.ReadBoolean();
 			LegendaryWorld = reader.ReadBoolean();
 			SkyOresSpawned = reader.ReadBoolean();
 		}

@@ -2,6 +2,7 @@ using System.IO;
 using Terraria;
 using Terraria.ModLoader;
 using GodsOnlyMod.Core;
+using GodsOnlyMod.TerrariaGods.Common.Systems;
 
 namespace GodsOnlyMod
 {
@@ -25,6 +26,15 @@ namespace GodsOnlyMod
 		public override void HandlePacket(BinaryReader reader, int whoAmI)
 		{
 			byte messageType = reader.ReadByte();
+			if (messageType == 2)
+			{
+				if (Main.netMode != Terraria.ID.NetmodeID.Server || whoAmI < 0 || whoAmI >= Main.maxPlayers || !Main.player[whoAmI].active)
+					return;
+
+				AetherfallSystem.TryStart(Main.player[whoAmI]);
+				return;
+			}
+
 			if (messageType != 1)
 				return;
 

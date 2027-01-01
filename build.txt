@@ -1,6 +1,6 @@
-displayName = OnP: Gods Only Expansion Mod
+displayName = Gods Only Expansion Mod
 author = join Github salicborgieOnPGodsMod
 version = 1.0.5.9
-weakReferences = GodsOnlyMusic, TerrariaGodsMod, TerrariaGodsMusic
-sortAfter = GodsOnlyMusic, TerrariaGodsMod, TerrariaGodsMusic
-description = [c/B78BFF:VOID] and [c/8EDBFF:CELESTIAL] progression: custom bosses, Aetherfall, new biomes, weapons, accessories, and optional vanilla balance changes.
+weakReferences = BossChecklist, CalamityMod, CalamityModMusic, ThoriumMod
+sortAfter = BossChecklist, CalamityMod, CalamityModMusic, ThoriumMod
+description = A unified Terraria expansion with cosmic bosses, custom biomes, weapons, progression, and original bundled soundtrack.

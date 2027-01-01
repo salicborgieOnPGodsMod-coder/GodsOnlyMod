@@ -1,0 +1,592 @@
+# This file will automatically update with entries for new content after a build and reload.
+# Please read https://github.com/tModLoader/tModLoader/wiki/Localization to learn more about localization and these files.
+
+Mods: {
+	GodsOnlyMod: {
+		Biomes: {
+			AstralBiome: {
+				DisplayName: Astral Caverns
+				Description: A custom starfield hangs above crystal veins still humming with Astral Deus's power.
+			}
+
+			InfinityRealmBiome: {
+				DisplayName: Infinite Expanse
+				Description: A remote astral dimension reached through a crafted realm key.
+			}
+
+			MarianaTrenchBiome: {
+				DisplayName: Mariana Trench
+				Description: A dark ocean abyss on the western edge of the world.
+			}
+
+			VoidDepthsBiome: {
+				DisplayName: Void Depths
+				Description: A lightless ocean rift hidden beneath the eastern sea.
+			}
+		}
+
+		Subworlds.InfinityRealm.DisplayName: Infinite Expanse
+
+		Conditions: {
+			TwinsDefeated: Defeat The Twins first
+			PrimeDefeated: Defeat Skeletron Prime first
+			DestroyerDefeated: Defeat The Destroyer first
+			YharonDefeated: Defeat Yharon, Blazing Dragon first
+			CosmosSovereignDefeated: Defeat Cosmos Sovereign first
+			TyrantWarriorDefeated: Defeat Tyrant Warrior first
+			EyeOfCthulhuDefeated: Defeat the Eye of Cthulhu first
+			EvilBossDefeated: Defeat the world evil boss first
+			SkeletronDefeated: Defeat Skeletron first
+			PlanteraDefeated: Defeat Plantera first
+			QueenSlimeDefeated: Defeat Queen Slime first
+		}
+
+		Bestiary: {
+			AetherfallWraith: A drifting shard of the falling starstorm, drawn to the living by its fading light.
+			AetherfallHarrier: A predatory sentinel that rides the Aetherfall's currents and shepherds lesser wraiths.
+			AetherfallSovereign: The will behind the starfall, folding a storm of astral energy into deliberate, lethal patterns.
+		}
+
+		Progression: {
+			EyeOfCthulhuFirst: The eye of the world watches first; defeat it before daring to awaken the crimson or corruption.
+			QueenSlimeFirst: Queen Slime must fall before the Twins can be summoned.
+			TwinsFirst: Defeat the Twins before summoning Skeletron Prime.
+			PrimeFirst: Defeat Skeletron Prime and gather five Souls of Fright before summoning the Destroyer.
+			EvilBossFirst: Break the power of your world evil before calling the Queen Bee or disturbing the old dungeon.
+			SkeletronFirst: Lay the dungeon guardian to rest before challenging the Wall of Flesh or the mechanical terrors.
+			PlanteraFirst: Let Plantera reclaim the jungle before drawing Duke Fishron or the Empress of Light into the fray.
+		}
+
+		Configs: {
+			TerrariaGodsConfig: {
+				ChaosDifficulty: {
+					Label: Chaos Difficulty
+					Tooltip: Toggle the Chaos boss challenge for the current world. The world announces whether it is active when loaded.
+				}
+
+				LegendaryDifficulty: {
+					Label: Seedless Legendary Difficulty
+					Tooltip: Apply a Legendary-level boss challenge without changing world seed or size
+				}
+
+				ChaosVanillaBossAttacks: {
+					Label: Chaos Attacks for Vanilla Bosses
+					Tooltip: Let vanilla bosses use the extra Chaos projectile patterns below half health.
+				}
+			}
+		}
+	}
+}
+
+BossChecklist: {
+	Aetherfall.SpawnInfo: Use an Aetherfall Sigil after defeating the Moon Lord. Defeat six Aetherfall Wraiths, then the Harrier, to call forth the Sovereign.
+	AetherfallWraith.SpawnInfo: Appears as part of the Aetherfall.
+	AetherfallHarrier.SpawnInfo: Defeat six Aetherfall Wraiths during the event.
+	AetherfallSovereign.SpawnInfo: Defeat the Aetherfall Harrier during the event.
+	HellfireWarden.SpawnInfo: Use a Cinder Idol in The Underworld.
+	ThunderWeaverHead.SpawnInfo: Use a Thunder Core anytime in Hardmode.
+	ElectricWeaverHead.SpawnInfo: Use an Electric Arc Worm after defeating Moon Lord.
+	CosmosHarbinger.SpawnInfo: Use a Cosmic Abyssal Crown after defeating Electric Weaver.
+	DevourerOfCosmosHead.SpawnInfo: Use a Cosmic Void Core after defeating Cosmos Harbinger.
+	YharonBlazingDragon.SpawnInfo: Use a Blazing Dragon Egg after defeating Devourer of Cosmos.
+	CosmicAres.SpawnInfo: Use a Cosmic Exo Prism after defeating Yharon, Blazing Dragon.
+	BrimstoneGoddessCalamitas.SpawnInfo: Use a Brimstone Goddess Chalice after defeating the Cosmic Mechs.
+}
+
+NPCs: {
+	CinderStalker.DisplayName: Cinder Stalker
+	AstralWisp.DisplayName: Astral Wisp
+	RiftHound.DisplayName: Rift Hound
+	EmberWraith.DisplayName: Ember Wraith
+	TempleAcolyte.DisplayName: Temple Acolyte
+	HellfireWarden.DisplayName: Hellfire Warden
+	AbyssalEmberling.DisplayName: Abyssal Emberling
+
+	ThunderWeaverHead: {
+		BossChecklistIntegration.EntryName: Thunder Weaver Head
+		DisplayName: Thunder Weaver Head
+	}
+
+	ElectricWeaverHead: {
+		BossChecklistIntegration.EntryName: Electric Weaver Head
+		DisplayName: Electric Weaver Head
+	}
+
+	CosmosHarbinger.DisplayName: Cosmos Harbinger
+
+	DevourerOfCosmosHead: {
+		BossChecklistIntegration.EntryName: Devourer Of Cosmos Head
+		DisplayName: Devourer Of Cosmos Head
+	}
+
+	YharonBlazingDragon.DisplayName: Yharon Blazing Dragon
+
+	CosmicAres: {
+		BossChecklistIntegration.EntryName: Cosmic Ares
+		DisplayName: Cosmic Ares
+	}
+
+	BrimstoneGoddessCalamitas.DisplayName: Brimstone Goddess Calamitas
+	CosmicApollo.DisplayName: Cosmic Apollo
+	CosmicArtemis.DisplayName: Cosmic Artemis
+	DevourerOfCosmosBody.DisplayName: Devourer Of Cosmos Body
+	DevourerOfCosmosTail.DisplayName: Devourer Of Cosmos Tail
+	ElectricWeaverBody.DisplayName: Electric Weaver Body
+	ElectricWeaverTail.DisplayName: Electric Weaver Tail
+	ThunderWeaverBody.DisplayName: Thunder Weaver Body
+	ThunderWeaverTail.DisplayName: Thunder Weaver Tail
+	AbyssalWyvern.DisplayName: Abyssal Wyvern
+	CosmicVoidweaver.DisplayName: Cosmic Voidweaver
+
+	AbyssalScholar: {
+		DisplayName: Abyssal Scholar
+
+		TownNPCMood: {
+			Content: I am content.
+			NoHome: I hate not having a home.
+			FarFromHome: I am too far from home.
+			LoveSpace: I love having so much space.
+			DislikeCrowded: I dislike how crowded I am.
+			HateCrowded: I hate how crowded I am.
+			LikeNPC_Princess: I like {NPCName}.
+			Princess_LovesNPC: I like {NPCName}.
+		}
+	}
+
+	BrimstoneHerald.DisplayName: Brimstone Herald
+	CosmicGeneral.DisplayName: Cosmic General
+	CosmosSovereign.DisplayName: Cosmos Sovereign
+	DesertMeg.DisplayName: Desert Meg
+	TyrantWarrior.DisplayName: Tyrant Warrior
+	Yaron.DisplayName: Yaron
+	AetherfallWraith.DisplayName: Aetherfall Wraith
+
+	AetherfallHarrier: {
+		DisplayName: Aetherfall Harrier
+		BossChecklistIntegration.EntryName: Aetherfall Harrier
+	}
+
+	AetherfallSovereign: {
+		DisplayName: Aetherfall Sovereign
+		BossChecklistIntegration.EntryName: Aetherfall Sovereign
+	}
+}
+
+Buffs: {
+	AshenStagMountBuff: {
+		DisplayName: Ashen Stag Mount
+		Description: Ride the swift, sure-footed ashen stag.
+	}
+
+	RiftDrakeMountBuff: {
+		DisplayName: Rift Drake Mount
+		Description: Ride the rift drake and briefly glide through the air.
+	}
+
+	EmberheartBuff: {
+		DisplayName: Emberheart
+		Description: Increased life regeneration and melee damage.
+	}
+
+	VoidguardBuff: {
+		DisplayName: Voidguard
+		Description: Increased defense and damage reduction.
+	}
+
+	StarfallBuff: {
+		DisplayName: Starfall
+		Description: Increased magic damage, critical chance, and mana regeneration.
+	}
+
+	AbyssalAegisBuff: {
+		DisplayName: Abyssal Aegis Buff
+		Description: Mods.GodsOnlyMod.TerrariaGods.Buffs.AbyssalAegisBuff.Description
+	}
+
+	AbyssalSteedBuff: {
+		DisplayName: Abyssal Steed Buff
+		Description: Mods.GodsOnlyMod.TerrariaGods.Buffs.AbyssalSteedBuff.Description
+	}
+
+	ChaosCurseDebuff: {
+		DisplayName: Chaos Curse Debuff
+		Description: Mods.GodsOnlyMod.TerrariaGods.Buffs.ChaosCurseDebuff.Description
+	}
+
+	HellfireWrathBuff: {
+		DisplayName: Hellfire Wrath Buff
+		Description: Mods.GodsOnlyMod.TerrariaGods.Buffs.HellfireWrathBuff.Description
+	}
+
+	StarlightOverdriveBuff: {
+		DisplayName: Starlight Overdrive Buff
+		Description: Mods.GodsOnlyMod.TerrariaGods.Buffs.StarlightOverdriveBuff.Description
+	}
+
+	SovereignAscensionBuff: {
+		DisplayName: Sovereign Ascension Buff
+		Description: Mods.GodsOnlyMod.TerrariaGods.Buffs.SovereignAscensionBuff.Description
+	}
+}
+
+Items: {
+	AetherfallSigil.DisplayName: Aetherfall Sigil
+	AetherfallMantle.DisplayName: Aetherfall Mantle
+	AetherglassBlockItem.DisplayName: Aetherglass Block
+	AetherglassWallItem.DisplayName: Aetherglass Wall
+	AbyssalBrand.DisplayName: Abyssal Brand
+	MarianaTrenchStoneBlockItem.DisplayName: Trenchstone
+	VoidDepthStoneBlockItem.DisplayName: Voidstone
+	VoidOre.DisplayName: Void Ore
+	MarianaScale.DisplayName: Leviathan Scale
+	VoidScale.DisplayName: Void Scale
+	MarianaTrenchDivingSuit.DisplayName: Trench Diver Suit
+	VoidDepthsDivingSuit.DisplayName: Void Diver Suit
+	MarianaTrident.DisplayName: Trench Trident
+	VoidDepthSpear.DisplayName: Void Depth Spear
+	MarianaPearlCharm.DisplayName: Mariana Pearl Charm
+	VoidPressureCore.DisplayName: Void Pressure Core
+
+	VoidSnailShell: {
+		DisplayName: Void Snail Shell
+		Tooltip: Use at the deepest floor of the Void Depths to awaken Eric, the Primordial Leviathan.
+	}
+
+	HallowedOre.DisplayName: Hallowed Ore
+	UnhallowedOre.DisplayName: Unhallowed Ore
+	HallowedPickaxe.DisplayName: Hallowed Pickaxe
+	CinderfallBow.DisplayName: Cinderfall Bow
+	AstralPulseStaff.DisplayName: Astral Pulse Staff
+	RiftRepeater.DisplayName: Rift Repeater
+	InfernalSickle.DisplayName: Infernal Sickle
+	VoidglassLance.DisplayName: Voidglass Lance
+	CinderheartCharm.DisplayName: Cinderheart Charm
+	AstralConduit.DisplayName: Astral Conduit
+	AshenStagWhistle.DisplayName: Ashen Stag Whistle
+	RiftDrakeBell.DisplayName: Rift Drake Bell
+	EmberheartPotion.DisplayName: Emberheart Potion
+	VoidguardElixir.DisplayName: Voidguard Elixir
+	StarfallTonic.DisplayName: Starfall Tonic
+	HellfireTempleBrickItem.DisplayName: Hellfire Temple Brick
+	HellfireTemplePlatformItem.DisplayName: Hellfire Temple Platform
+	HellfireTempleCrystalItem.DisplayName: Hellfire Temple Crystal
+	HellfireTemplePillarItem.DisplayName: Hellfire Temple Pillar
+	InfernalCore.DisplayName: Infernal Core
+	AstralShard.DisplayName: Astral Shard
+	Cinderbomb.DisplayName: Cinderbomb
+	AstralFurnaceItem.DisplayName: Astral Furnace
+
+	AstralgelionSigil: {
+		DisplayName: Astralgelion Sigil
+		Tooltip: Summons the Astralgelion Slime after the Cosmic Mechs are defeated
+	}
+
+	SoulOfInfinity: {
+		DisplayName: Soul of Infinity
+		Tooltip: Become the Avatar of Infinity. Four animated singularity blades orbit and strike nearby foes; forged with the Ultimate Singularity's core and the mod's greatest relics.
+	}
+
+	InfiniteEmber.DisplayName: Infinite Ember
+	InfiniteStar.DisplayName: Infinite Star
+	InfiniteVoid.DisplayName: Infinite Void
+	InfiniteGod.DisplayName: Infinite God
+
+	InfinityRealmKey: {
+		DisplayName: Infinite Realm Key
+		Tooltip: Enter or leave the Infinite Expanse
+	}
+
+	ElectriciteForgeItem.DisplayName: Electricite Forge
+
+	ElectriciteCuirass: {
+		DisplayName: Electricite Cuirass
+		Tooltip: A charged accessory cuirass. +8 defense and 6% damage.
+	}
+
+	ElectriciteBlade: {
+		DisplayName: Electricite Blade
+		Tooltip: A pre-Hardmode blade that crackles with blue electricity.
+	}
+
+	PillarStarterBag: {
+		DisplayName: Pillar Starter Bag
+		Tooltip: Starts the six-pillar trial awakened after the Brimstone Herald
+	}
+
+	HeraldPillarFragment.DisplayName: Herald Pillar Fragment
+
+	UltimateSingularitySigil: {
+		DisplayName: Ultimate Singularity Sigil
+		Tooltip: Calls the final collapse after the Terraria Gods trials and Moon Lord
+	}
+
+	UltimateSingularityCore.DisplayName: Ultimate Singularity Core
+	GalaxiaDestroyer.DisplayName: Galaxia Destroyer
+	Annihilator.DisplayName: Annihilator
+	Obliterator.DisplayName: Obliterator
+	Murakatana.DisplayName: Murakatana
+
+	ArchOfTheCosmos: {
+		DisplayName: Arch of the Cosmos
+		Tooltip: A sovereign arc forged after Cosmos Sovereign falls
+	}
+
+	AuricTeslaHead.DisplayName: Auric Tesla Helm
+	AuricTeslaSuit.DisplayName: Auric Tesla Suit
+	AuricTeslaLeggings.DisplayName: Auric Tesla Leggings
+	AuricTeslaAnvilItem.DisplayName: Auric Tesla Anvil
+	CosmicShield.DisplayName: Cosmic Shield
+	CosmicGauntlet.DisplayName: Cosmic Gauntlet
+	DesertSerpentSigil.DisplayName: Desert Serpent Sigil
+	DesertMegSigil.DisplayName: Desert Meg Sigil
+	TyrantWarriorSigil.DisplayName: Tyrant Warrior Sigil
+	CosmicGeneralSigil.DisplayName: Cosmic General Sigil
+	CelesticTracers.DisplayName: Celestic Tracers
+	InfinityEmber.DisplayName: Infinite Ember
+	InfinityStar.DisplayName: Infinite Star
+	InfinityVoid.DisplayName: Infinite Void
+	InfinityGod.DisplayName: Infinite God
+
+	HellfireGreatsword: {
+		DisplayName: Hellfire Greatsword
+		Tooltip:
+			'''
+			Template of an item
+			Replacing this tooltip is duty 
+			It's snowing on Mt.Fuji
+			'''
+	}
+
+	CinderIdol: {
+		DisplayName: Cinder Idol
+		Tooltip: ""
+	}
+
+	AbyssalCinder: {
+		DisplayName: Abyssal Cinder
+		Tooltip: ""
+	}
+
+	AbyssalGodslayer: {
+		DisplayName: Abyssal Godslayer
+		Tooltip: ""
+	}
+
+	BrimstoneCataclysm: {
+		DisplayName: Brimstone Cataclysm
+		Tooltip: ""
+	}
+
+	FieryGreatsword: {
+		DisplayName: Fiery Greatsword
+		Tooltip: ""
+	}
+
+	AbyssalSeraphWings: {
+		DisplayName: Abyssal Seraph Wings
+		Tooltip: ""
+	}
+
+	PrimordialAbyssAegis: {
+		DisplayName: Primordial Abyss Aegis
+		Tooltip: ""
+	}
+
+	AbyssalHellstoneBreastplate: {
+		DisplayName: Abyssal Hellstone Breastplate
+		Tooltip: ""
+	}
+
+	AbyssalHellstoneGreaves: {
+		DisplayName: Abyssal Hellstone Greaves
+		Tooltip: ""
+	}
+
+	AbyssalHellstoneHelmet: {
+		DisplayName: Abyssal Hellstone Helmet
+		Tooltip: ""
+	}
+
+	BlazingDragonEgg: {
+		DisplayName: Blazing Dragon Egg
+		Tooltip: ""
+	}
+
+	BrimstoneGoddessChalice: {
+		DisplayName: Brimstone Goddess Chalice
+		Tooltip: ""
+	}
+
+	CosmicAbyssalCrown: {
+		DisplayName: Cosmic Abyssal Crown
+		Tooltip: ""
+	}
+
+	CosmicExoPrism: {
+		DisplayName: Cosmic Exo Prism
+		Tooltip: ""
+	}
+
+	CosmicVoidCore: {
+		DisplayName: Cosmic Void Core
+		Tooltip: ""
+	}
+
+	CosmosHarbingerBag: {
+		DisplayName: Cosmos Harbinger Bag
+		Tooltip: ""
+	}
+
+	ElectricArcWorm: {
+		DisplayName: Electric Arc Worm
+		Tooltip: ""
+	}
+
+	HellfireWardenBag: {
+		DisplayName: Hellfire Warden Bag
+		Tooltip: ""
+	}
+
+	ThunderCore: {
+		DisplayName: Thunder Core
+		Tooltip: ""
+	}
+
+	AbyssalSoulCore: {
+		DisplayName: Abyssal Soul Core
+		Tooltip: ""
+	}
+
+	AbyssalWarhorn: {
+		DisplayName: Abyssal Warhorn
+		Tooltip: ""
+	}
+
+	AbyssalHellstoneBar: {
+		DisplayName: Abyssal Hellstone Bar
+		Tooltip: ""
+	}
+
+	AbyssalHellstoneOre: {
+		DisplayName: Abyssal Hellstone Ore
+		Tooltip: ""
+	}
+
+	AbyssalHellbow: {
+		DisplayName: Abyssal Hellbow
+		Tooltip: ""
+	}
+
+	AbyssalInfernoStaff: {
+		DisplayName: Abyssal Inferno Staff
+		Tooltip: ""
+	}
+
+	BlazingDragonFury: {
+		DisplayName: Blazing Dragon Fury
+		Tooltip: ""
+	}
+
+	BrimstoneGoddessApocalypse: {
+		DisplayName: Brimstone Goddess Apocalypse
+		Tooltip: ""
+	}
+
+	CosmicDevourerScythe: {
+		DisplayName: Cosmic Devourer Scythe
+		Tooltip: ""
+	}
+
+	ExoCelestialCannon: {
+		DisplayName: Exo Celestial Cannon
+		Tooltip: ""
+	}
+
+	SoulOfGods: {
+		DisplayName: Soul Of Gods
+		Tooltip: ""
+	}
+
+	BabyDragonWhistle: {
+		DisplayName: Baby Dragon Whistle
+		Tooltip: ""
+	}
+
+	ElectricBar: {
+		DisplayName: Electric Bar
+		Tooltip: ""
+	}
+
+	ElectricOre: {
+		DisplayName: Electric Ore
+		Tooltip: ""
+	}
+}
+
+Projectiles: {
+	HellfireAbyssSlash.DisplayName: Hellfire Abyss Slash
+	HellfireProjectile.DisplayName: Hellfire Projectile
+}
+
+Biomes: {
+	HellfireTempleBiome: {
+		DisplayName: Hellfire Temple
+		TownNPCDialogueName: the Hellfire Temple
+	}
+
+	HellfireAbyssBiome: {
+		DisplayName: Hellfire Abyss Biome
+		TownNPCDialogueName: the Hellfire Abyss Biome
+	}
+
+	ElectricTempleBiome: {
+		TownNPCDialogueName: the Electric Temple Biome
+		DisplayName: Electric Temple Biome
+	}
+}
+
+Tiles: {
+	AstralFurnace.MapEntry: Astral Furnace
+	HellfireTempleBrickTile.MapEntry: Hellfire Temple Brick
+	HellfireTempleCrystalTile.MapEntry: Hellfire Temple Crystal
+	HellfireTemplePillarTile.MapEntry: Hellfire Temple Pillar
+	HellfireTemplePlatformTile.MapEntry: Hellfire Temple Platform
+	AbyssalHellstoneTile.MapEntry: Abyssal Hellstone Tile
+	ElectricTempleBrickTile.MapEntry: Electric Temple Brick Tile
+	ElectricOreTile.MapEntry: Electric Ore Tile
+	AuricTeslaOreTile.MapEntry: Auric Tesla Ore Tile
+	HallowedOreTile.MapEntry: Hallowed Ore
+	UnhallowedOreTile.MapEntry: Unhallowed Ore
+}
+
+Configs: {
+	TerrariaGodsConfig: {
+		DisplayName: Terraria Gods Config
+		Headers.ChaosDifficulty: Chaos Difficulty Header
+
+		ChaosDifficulty: {
+			Label: Chaos Difficulty
+			Tooltip: Enables Chaos boss scaling for this world. Disabled by default.
+		}
+
+		ChaosBossHealthMultiplier: {
+			Label: Boss Health Multiplier
+			Tooltip: Sets boss maximum health in Chaos Difficulty.
+		}
+
+		ChaosBossDamageMultiplier: {
+			Label: Boss Damage Multiplier
+			Tooltip: Sets boss contact damage in Chaos Difficulty.
+		}
+
+		ChaosEnrageProjectiles: {
+			Label: Extra Enrage Attacks
+			Tooltip: Enables extra projectiles for Terraria Gods bosses and Plantera below half health.
+		}
+
+		ChaosChatAnnouncement: {
+			Label: Announce Chaos Difficulty
+			Tooltip: Shows a chat message when a world loads with Chaos Difficulty enabled.
+		}
+	}
+}

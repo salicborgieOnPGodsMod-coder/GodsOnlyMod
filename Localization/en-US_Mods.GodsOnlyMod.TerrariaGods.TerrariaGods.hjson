@@ -1,0 +1,1109 @@
+# This file will automatically update with entries for new content after a build and reload.
+# Please read https://github.com/tModLoader/tModLoader/wiki/Localization to learn more about localization and these files.
+
+Mods: {
+	GodsOnlyMod: {
+		Biomes: {
+			AstralBiome: {
+				DisplayName: Astral Caverns
+				Description: A custom starfield hangs above crystal veins still humming with Astral Deus's power.
+			}
+		}
+	}
+}
+
+BossChecklist: {
+	HellfireWarden.SpawnInfo: Use a Cinder Idol in The Underworld.
+	ThunderWeaverHead.SpawnInfo: Use a Thunder Core anytime in Hardmode.
+	ElectricWeaverHead.SpawnInfo: Use an Electric Arc Worm after defeating Moon Lord.
+	CosmosHarbinger.SpawnInfo: Use a Cosmic Abyssal Crown after defeating Electric Weaver.
+	DevourerOfCosmosHead.SpawnInfo: Use a Cosmic Void Core after defeating Cosmos Harbinger.
+	YharonBlazingDragon.SpawnInfo: Use a Blazing Dragon Egg after defeating Devourer of Cosmos.
+	CosmicAres.SpawnInfo: Use a Cosmic Exo Prism after defeating Yharon, Blazing Dragon.
+	BrimstoneGoddessCalamitas.SpawnInfo: Use a Brimstone Goddess Chalice after defeating the Cosmic Mechs.
+}
+
+NPCs: {
+	CinderStalker.DisplayName: Cinder Stalker
+	AstralWisp.DisplayName: Astral Wisp
+	RiftHound.DisplayName: Rift Hound
+	EmberWraith.DisplayName: Ember Wraith
+	TempleAcolyte.DisplayName: Temple Acolyte
+	HellfireWarden.DisplayName: Hellfire Warden
+	AbyssalEmberling.DisplayName: Abyssal Emberling
+
+	ThunderWeaverHead: {
+		BossChecklistIntegration.EntryName: Thunder Weaver Head
+		DisplayName: Thunder Weaver Head
+	}
+
+	ElectricWeaverHead: {
+		BossChecklistIntegration.EntryName: Electric Weaver Head
+		DisplayName: Electric Weaver Head
+	}
+
+	CosmosHarbinger.DisplayName: Cosmos Harbinger
+
+	DevourerOfCosmosHead: {
+		BossChecklistIntegration.EntryName: Devourer Of Cosmos Head
+		DisplayName: Devourer Of Cosmos Head
+	}
+
+	YharonBlazingDragon.DisplayName: Yharon Blazing Dragon
+	Yharon.DisplayName: Yharon
+
+	CosmicAres: {
+		BossChecklistIntegration.EntryName: Cosmic Ares
+		DisplayName: Cosmic Ares
+	}
+
+	BrimstoneGoddessCalamitas.DisplayName: Brimstone Goddess Calamitas
+	CosmicApollo.DisplayName: Cosmic Apollo
+	CosmicArtemis.DisplayName: Cosmic Artemis
+	DevourerOfCosmosBody.DisplayName: Devourer Of Cosmos Body
+	DevourerOfCosmosTail.DisplayName: Devourer Of Cosmos Tail
+	ElectricWeaverBody.DisplayName: Electric Weaver Body
+	ElectricWeaverTail.DisplayName: Electric Weaver Tail
+
+	ElectricWeaver: {
+		BossChecklistIntegration.EntryName: Electric Weaver
+		DisplayName: Electric Weaver
+	}
+
+	ThunderWeaverBody.DisplayName: Thunder Weaver Body
+	ThunderWeaverTail.DisplayName: Thunder Weaver Tail
+
+	ThunderWeaver: {
+		BossChecklistIntegration.EntryName: Thunder Weaver
+		DisplayName: Thunder Weaver
+	}
+
+	AbyssalWyvern.DisplayName: Abyssal Wyvern
+	CosmicVoidweaver.DisplayName: Cosmic Voidweaver
+
+	AbyssalScholar: {
+		DisplayName: Abyssal Scholar
+
+		TownNPCMood: {
+			Content: I am content.
+			NoHome: I hate not having a home.
+			FarFromHome: I am too far from home.
+			LoveSpace: I love having so much space.
+			DislikeCrowded: I dislike how crowded I am.
+			HateCrowded: I hate how crowded I am.
+			LikeNPC_Princess: I like {NPCName}.
+			Princess_LovesNPC: I like {NPCName}.
+		}
+	}
+
+	BrimstoneHerald.DisplayName: Brimstone Herald
+	CosmicGeneral.DisplayName: Cosmic General
+	CosmosSovereign.DisplayName: Cosmos Sovereign
+	DesertMeg.DisplayName: Desert Meg
+	TyrantWarrior.DisplayName: Tyrant Warrior
+	Yaron.DisplayName: Yaron
+	CrimsonicPerforators.DisplayName: Crimsonic Perforators
+	CorruptedHive.DisplayName: Corrupted Hive
+	SupremeGoddessCalamitas.DisplayName: Supreme Goddess Calamitas
+	AstralDeus.DisplayName: Astral Deus
+	CosmosSlime.DisplayName: Cosmos Slime
+	HarbingerOfSeer.DisplayName: Harbinger Of Seer
+	HarbingerOfSoul.DisplayName: Harbinger Of Soul
+	HarbingerOfSpirit.DisplayName: Harbinger Of Spirit
+	HarbingerOfDecay.DisplayName: Harbinger Of Decay
+	HarbingerOfDeath.DisplayName: Harbinger Of Death
+	HarbingerOfLies.DisplayName: Harbinger Of Lies
+	HarbingerOfTruth.DisplayName: Harbinger Of Truth
+	HarbingerOfCosmos.DisplayName: Harbinger Of Cosmos
+	HarbingerOfLife.DisplayName: Harbinger Of Life
+	AstralgelionSlime.DisplayName: Astralgelion Slime
+	HeartOfCthulhu.DisplayName: Heart Of Cthulhu
+	TheTrueVoid.DisplayName: The True Void
+	CosmicChampion.DisplayName: Cosmic Champion
+	TheCosmicVoid.DisplayName: The Cosmic Void
+	TrueCosmosVoid.DisplayName: True Cosmos Void
+	EricPrimordialLeviathan.DisplayName: Eric Primordial Leviathan
+	EricPrimordialLeviathanBody.DisplayName: Primordial Leviathan Segment
+	EricPrimordialLeviathanTail.DisplayName: Primordial Leviathan Tail
+	CosmosChampionOfVoid.DisplayName: Cosmos Champion Of Void
+	AstralDeusBody.DisplayName: Astral Deus Body
+	AstralDeusTail.DisplayName: Astral Deus Tail
+
+	Nexus: {
+		DisplayName: Nexus
+
+		TownNPCMood: {
+			Content: I am content.
+			NoHome: I hate not having a home.
+			FarFromHome: I am too far from home.
+			LoveSpace: I love having so much space.
+			DislikeCrowded: I dislike how crowded I am.
+			HateCrowded: I hate how crowded I am.
+			LikeNPC_Princess: I like {NPCName}.
+			Princess_LovesNPC: I like {NPCName}.
+		}
+	}
+
+	Noxan: {
+		DisplayName: Noxan
+
+		TownNPCMood: {
+			Content: I am content.
+			NoHome: I hate not having a home.
+			FarFromHome: I am too far from home.
+			LoveSpace: I love having so much space.
+			DislikeCrowded: I dislike how crowded I am.
+			HateCrowded: I hate how crowded I am.
+			LikeNPC_Princess: I like {NPCName}.
+			Princess_LovesNPC: I like {NPCName}.
+		}
+	}
+
+	DesertSerpent.DisplayName: Desert Serpent
+	UltimateSingularity.DisplayName: Ultimate Singularity
+	CelestiaPillar.DisplayName: Celestia Pillar
+	CosmicPillar.DisplayName: Cosmic Pillar
+	NecromancerPillar.DisplayName: Necromancer Pillar
+	RadiantPillar.DisplayName: Radiant Pillar
+	SymphoniaPillar.DisplayName: Symphonia Pillar
+	TrueMeleePillar.DisplayName: True Melee Pillar
+	JungleSlayer.DisplayName: Jungle Slayer
+	MarianaTrenchLeviathan.DisplayName: Mariana Trench Leviathan
+	MarianaTrenchStalker.DisplayName: Mariana Trench Stalker
+	TrackerOfVoid.DisplayName: Tracker Of Void
+	VoidDepthCrawler.DisplayName: Void Depth Crawler
+	VoidDepthsSentinel.DisplayName: Void Depths Sentinel
+	VoidSnail.DisplayName: Void Snail
+	VoidWalker.DisplayName: Void Walker
+	CosmicGeneralMini.DisplayName: Cosmic General Mini
+	DesertMegalodonMini.DisplayName: Desert Megalodon Mini
+	AetherfallSovereign.DisplayName: Aetherfall Sovereign
+	AetherfallHarrier.DisplayName: Aetherfall Harrier
+	AetherfallWraith.DisplayName: Aetherfall Wraith
+}
+
+Buffs: {
+	AshenStagMountBuff: {
+		DisplayName: Ashen Stag Mount
+		Description: Ride the swift, sure-footed ashen stag.
+	}
+
+	RiftDrakeMountBuff: {
+		DisplayName: Rift Drake Mount
+		Description: Ride the rift drake and briefly glide through the air.
+	}
+
+	EmberheartBuff: {
+		DisplayName: Emberheart
+		Description: Increased life regeneration and melee damage.
+	}
+
+	VoidguardBuff: {
+		DisplayName: Voidguard
+		Description: Increased defense and damage reduction.
+	}
+
+	StarfallBuff: {
+		DisplayName: Starfall
+		Description: Increased magic damage, critical chance, and mana regeneration.
+	}
+
+	AbyssalAegisBuff: {
+		DisplayName: Abyssal Aegis Buff
+		Description: Mods.GodsOnlyMod.Buffs.AbyssalAegisBuff.Description
+	}
+
+	AbyssalSteedBuff: {
+		DisplayName: Abyssal Steed Buff
+		Description: Mods.GodsOnlyMod.Buffs.AbyssalSteedBuff.Description
+	}
+
+	ChaosCurseDebuff: {
+		DisplayName: Chaos Curse Debuff
+		Description: Mods.GodsOnlyMod.Buffs.ChaosCurseDebuff.Description
+	}
+
+	HellfireWrathBuff: {
+		DisplayName: Hellfire Wrath Buff
+		Description: Mods.GodsOnlyMod.Buffs.HellfireWrathBuff.Description
+	}
+
+	StarlightOverdriveBuff: {
+		DisplayName: Starlight Overdrive Buff
+		Description: Mods.GodsOnlyMod.Buffs.StarlightOverdriveBuff.Description
+	}
+
+	SovereignAscensionBuff: {
+		DisplayName: Sovereign Ascension Buff
+		Description: Mods.GodsOnlyMod.Buffs.SovereignAscensionBuff.Description
+	}
+
+	CosmicGodsPresenceBuff: {
+		DisplayName: Cosmic Gods Presence Buff
+		Description: Mods.GodsOnlyMod.Buffs.CosmicGodsPresenceBuff.Description
+	}
+
+	OvergrowthBlessingBuff: {
+		DisplayName: Overgrowth Blessing Buff
+		Description: Mods.GodsOnlyMod.Buffs.OvergrowthBlessingBuff.Description
+	}
+
+	SoulOfNatureBuff: {
+		DisplayName: Soul Of Nature Buff
+		Description: Mods.GodsOnlyMod.Buffs.SoulOfNatureBuff.Description
+	}
+}
+
+Items: {
+	AbyssalBrand: {
+		DisplayName: Abyssal Brand
+		Tooltip: ""
+	}
+
+	CinderfallBow: {
+		DisplayName: Cinderfall Bow
+		Tooltip: ""
+	}
+
+	AstralPulseStaff: {
+		DisplayName: Astral Pulse Staff
+		Tooltip: ""
+	}
+
+	RiftRepeater: {
+		DisplayName: Rift Repeater
+		Tooltip: ""
+	}
+
+	InfernalSickle: {
+		DisplayName: Infernal Sickle
+		Tooltip: ""
+	}
+
+	VoidglassLance: {
+		DisplayName: Voidglass Lance
+		Tooltip: ""
+	}
+
+	CinderheartCharm: {
+		DisplayName: Cinderheart Charm
+		Tooltip: ""
+	}
+
+	AstralConduit: {
+		DisplayName: Astral Conduit
+		Tooltip: ""
+	}
+
+	AshenStagWhistle: {
+		DisplayName: Ashen Stag Whistle
+		Tooltip: ""
+	}
+
+	RiftDrakeBell: {
+		DisplayName: Rift Drake Bell
+		Tooltip: ""
+	}
+
+	EmberheartPotion: {
+		DisplayName: Emberheart Potion
+		Tooltip: ""
+	}
+
+	VoidguardElixir: {
+		DisplayName: Voidguard Elixir
+		Tooltip: ""
+	}
+
+	StarfallTonic: {
+		DisplayName: Starfall Tonic
+		Tooltip: ""
+	}
+
+	HellfireTempleBrickItem: {
+		DisplayName: Hellfire Temple Brick
+		Tooltip: ""
+	}
+
+	HellfireTemplePlatformItem: {
+		DisplayName: Hellfire Temple Platform
+		Tooltip: ""
+	}
+
+	HellfireTempleCrystalItem: {
+		DisplayName: Hellfire Temple Crystal
+		Tooltip: ""
+	}
+
+	HellfireTemplePillarItem: {
+		DisplayName: Hellfire Temple Pillar
+		Tooltip: ""
+	}
+
+	InfernalCore: {
+		DisplayName: Infernal Core
+		Tooltip: ""
+	}
+
+	AstralShard: {
+		DisplayName: Astral Shard
+		Tooltip: ""
+	}
+
+	Cinderbomb: {
+		DisplayName: Cinderbomb
+		Tooltip: ""
+	}
+
+	AstralFurnaceItem: {
+		DisplayName: Astral Furnace
+		Tooltip: ""
+	}
+
+	AstralgelionSigil: {
+		DisplayName: Astralgelion Sigil
+		Tooltip: Summons the Astralgelion Slime after the Cosmic Mechs are defeated
+	}
+
+	HellfireGreatsword: {
+		DisplayName: Hellfire Greatsword
+		Tooltip:
+			'''
+			Template of an item
+			Replacing this tooltip is duty 
+			It's snowing on Mt.Fuji
+			'''
+	}
+
+	CinderIdol: {
+		DisplayName: Cinder Idol
+		Tooltip: ""
+	}
+
+	AbyssalCinder: {
+		DisplayName: Abyssal Cinder
+		Tooltip: ""
+	}
+
+	AbyssalGodslayer: {
+		DisplayName: Abyssal Godslayer
+		Tooltip: ""
+	}
+
+	BrimstoneCataclysm: {
+		DisplayName: Brimstone Cataclysm
+		Tooltip: ""
+	}
+
+	FieryGreatsword: {
+		DisplayName: Fiery Greatsword
+		Tooltip: ""
+	}
+
+	AbyssalSeraphWings: {
+		DisplayName: Abyssal Seraph Wings
+		Tooltip: ""
+	}
+
+	PrimordialAbyssAegis: {
+		DisplayName: Primordial Abyss Aegis
+		Tooltip: ""
+	}
+
+	AbyssalHellstoneBreastplate: {
+		DisplayName: Abyssal Hellstone Breastplate
+		Tooltip: ""
+	}
+
+	AbyssalHellstoneGreaves: {
+		DisplayName: Abyssal Hellstone Greaves
+		Tooltip: ""
+	}
+
+	AbyssalHellstoneHelmet: {
+		DisplayName: Abyssal Hellstone Helmet
+		Tooltip: ""
+	}
+
+	BlazingDragonEgg: {
+		DisplayName: Blazing Dragon Egg
+		Tooltip: ""
+	}
+
+	BrimstoneGoddessChalice: {
+		DisplayName: Brimstone Goddess Chalice
+		Tooltip: ""
+	}
+
+	CosmicAbyssalCrown: {
+		DisplayName: Cosmic Abyssal Crown
+		Tooltip: ""
+	}
+
+	CosmicExoPrism: {
+		DisplayName: Cosmic Exo Prism
+		Tooltip: ""
+	}
+
+	CosmicVoidCore: {
+		DisplayName: Cosmic Void Core
+		Tooltip: ""
+	}
+
+	CosmosHarbingerBag: {
+		DisplayName: Cosmos Harbinger Bag
+		Tooltip: ""
+	}
+
+	ElectricArcWorm: {
+		DisplayName: Electric Arc Worm
+		Tooltip: ""
+	}
+
+	HellfireWardenBag: {
+		DisplayName: Hellfire Warden Bag
+		Tooltip: ""
+	}
+
+	ThunderCore: {
+		DisplayName: Thunder Core
+		Tooltip: ""
+	}
+
+	AbyssalSoulCore: {
+		DisplayName: Abyssal Soul Core
+		Tooltip: ""
+	}
+
+	AbyssalWarhorn: {
+		DisplayName: Abyssal Warhorn
+		Tooltip: ""
+	}
+
+	AbyssalHellstoneBar: {
+		DisplayName: Abyssal Hellstone Bar
+		Tooltip: ""
+	}
+
+	AbyssalHellstoneOre: {
+		DisplayName: Abyssal Hellstone Ore
+		Tooltip: ""
+	}
+
+	AbyssalHellbow: {
+		DisplayName: Abyssal Hellbow
+		Tooltip: ""
+	}
+
+	AbyssalInfernoStaff: {
+		DisplayName: Abyssal Inferno Staff
+		Tooltip: ""
+	}
+
+	BlazingDragonFury: {
+		DisplayName: Blazing Dragon Fury
+		Tooltip: ""
+	}
+
+	BrimstoneGoddessApocalypse: {
+		DisplayName: Brimstone Goddess Apocalypse
+		Tooltip: ""
+	}
+
+	CosmicDevourerScythe: {
+		DisplayName: Cosmic Devourer Scythe
+		Tooltip: ""
+	}
+
+	ExoCelestialCannon: {
+		DisplayName: Exo Celestial Cannon
+		Tooltip: ""
+	}
+
+	SoulOfGods: {
+		DisplayName: Soul Of Gods
+		Tooltip: ""
+	}
+
+	BabyDragonWhistle: {
+		DisplayName: Baby Dragon Whistle
+		Tooltip: ""
+	}
+
+	ElectricBar: {
+		DisplayName: Electric Bar
+		Tooltip: ""
+	}
+
+	ElectricOre: {
+		DisplayName: Electric Ore
+		Tooltip: ""
+	}
+
+	AstralDeusSigil: {
+		DisplayName: Astral Deus Sigil
+		Tooltip: ""
+	}
+
+	BrimstoneHeraldSigil: {
+		DisplayName: Brimstone Herald Sigil
+		Tooltip: ""
+	}
+
+	CorruptedHiveSigil: {
+		DisplayName: Corrupted Hive Sigil
+		Tooltip: ""
+	}
+
+	CosmicChampionSigil: {
+		DisplayName: Cosmic Champion Sigil
+		Tooltip: ""
+	}
+
+	CosmicVoidSigil: {
+		DisplayName: Cosmic Void Sigil
+		Tooltip: ""
+	}
+
+	CosmosChampionOfVoidSigil: {
+		DisplayName: Cosmos Champion Of Void Sigil
+		Tooltip: ""
+	}
+
+	CosmosSlimeSigil: {
+		DisplayName: Cosmos Slime Sigil
+		Tooltip: ""
+	}
+
+	CosmosSovereignSigil: {
+		DisplayName: Cosmos Sovereign Sigil
+		Tooltip: ""
+	}
+
+	CrimsonicPerforatorsSigil: {
+		DisplayName: Crimsonic Perforators Sigil
+		Tooltip: ""
+	}
+
+	ElectricArchWorm: {
+		DisplayName: Electric Arch Worm
+		Tooltip: ""
+	}
+
+	EricPrimordialLeviathanSigil: {
+		DisplayName: Eric Primordial Leviathan Sigil
+		Tooltip: ""
+	}
+
+	HarbingerOfCosmosSigil: {
+		DisplayName: Harbinger Of Cosmos Sigil
+		Tooltip: ""
+	}
+
+	HarbingerOfDeathSigil: {
+		DisplayName: Harbinger Of Death Sigil
+		Tooltip: ""
+	}
+
+	HarbingerOfDecaySigil: {
+		DisplayName: Harbinger Of Decay Sigil
+		Tooltip: ""
+	}
+
+	HarbingerOfLiesSigil: {
+		DisplayName: Harbinger Of Lies Sigil
+		Tooltip: ""
+	}
+
+	HarbingerOfLifeSigil: {
+		DisplayName: Harbinger Of Life Sigil
+		Tooltip: ""
+	}
+
+	HarbingerOfSeerSigil: {
+		DisplayName: Harbinger Of Seer Sigil
+		Tooltip: ""
+	}
+
+	HarbingerOfSoulSigil: {
+		DisplayName: Harbinger Of Soul Sigil
+		Tooltip: ""
+	}
+
+	HarbingerOfSpiritSigil: {
+		DisplayName: Harbinger Of Spirit Sigil
+		Tooltip: ""
+	}
+
+	HarbingerOfTruthSigil: {
+		DisplayName: Harbinger Of Truth Sigil
+		Tooltip: ""
+	}
+
+	HeartOfCthulhuSigil: {
+		DisplayName: Heart Of Cthulhu Sigil
+		Tooltip: ""
+	}
+
+	ThunderousCore: {
+		DisplayName: Thunderous Core
+		Tooltip: ""
+	}
+
+	TrueCosmosVoidSigil: {
+		DisplayName: True Cosmos Void Sigil
+		Tooltip: ""
+	}
+
+	TrueVoidSigil: {
+		DisplayName: True Void Sigil
+		Tooltip: ""
+	}
+
+	AstralBar: {
+		DisplayName: Astral Bar
+		Tooltip: ""
+	}
+
+	AuricTeslaBar: {
+		DisplayName: Auric Tesla Bar
+		Tooltip: ""
+	}
+
+	OvergrowthPetals: {
+		DisplayName: Overgrowth Petals
+		Tooltip: ""
+	}
+
+	SoulOfNature: {
+		DisplayName: Soul Of Nature
+		Tooltip: ""
+	}
+
+	SoulOfWorthy: {
+		DisplayName: Soul Of Worthy
+		Tooltip: ""
+	}
+
+	CosmicHalberd: {
+		DisplayName: Cosmic Halberd
+		Tooltip: ""
+	}
+
+	CosmicNebulaCannon: {
+		DisplayName: Cosmic Nebula Cannon
+		Tooltip: ""
+	}
+
+	CosmicPhantasm: {
+		DisplayName: Cosmic Phantasm
+		Tooltip: ""
+	}
+
+	CosmicPrism: {
+		DisplayName: Cosmic Prism
+		Tooltip: ""
+	}
+
+	CosmicRepeater: {
+		DisplayName: Cosmic Repeater
+		Tooltip: ""
+	}
+
+	CosmicSingularityCore: {
+		DisplayName: Cosmic Singularity Core
+		Tooltip: ""
+	}
+
+	CosmicSolarEruption: {
+		DisplayName: Cosmic Solar Eruption
+		Tooltip: ""
+	}
+
+	CosmicStarbreaker: {
+		DisplayName: Cosmic Starbreaker
+		Tooltip: ""
+	}
+
+	CosmicStardustStaff: {
+		DisplayName: Cosmic Stardust Staff
+		Tooltip: ""
+	}
+
+	ThanatosReactor: {
+		DisplayName: Thanatos Reactor
+		Tooltip: ""
+	}
+
+	AstralOre: {
+		DisplayName: Astral Ore
+		Tooltip: ""
+	}
+
+	AuricTeslaOre: {
+		DisplayName: Auric Tesla Ore
+		Tooltip: ""
+	}
+
+	NexusOath: {
+		DisplayName: Nexus Oath
+		Tooltip: ""
+	}
+
+	OmnipotentSlayer: {
+		DisplayName: Omnipotent Slayer
+		Tooltip: ""
+	}
+
+	CelesticTracers: {
+		DisplayName: Celestic Tracers
+		Tooltip: ""
+	}
+
+	CosmicGauntlet: {
+		DisplayName: Cosmic Gauntlet
+		Tooltip: ""
+	}
+
+	CosmicShield: {
+		DisplayName: Cosmic Shield
+		Tooltip: ""
+	}
+
+	InfiniteEmber: {
+		DisplayName: Infinite Ember
+		Tooltip: ""
+	}
+
+	InfiniteGod: {
+		DisplayName: Infinite God
+		Tooltip: ""
+	}
+
+	InfiniteStar: {
+		DisplayName: Infinite Star
+		Tooltip: ""
+	}
+
+	InfiniteVoid: {
+		DisplayName: Infinite Void
+		Tooltip: ""
+	}
+
+	SoulOfInfinity: {
+		DisplayName: Soul Of Infinity
+		Tooltip: ""
+	}
+
+	AuricTeslaHead: {
+		DisplayName: Auric Tesla Head
+		Tooltip: ""
+	}
+
+	AuricTeslaLeggings: {
+		DisplayName: Auric Tesla Leggings
+		Tooltip: ""
+	}
+
+	AuricTeslaSuit: {
+		DisplayName: Auric Tesla Suit
+		Tooltip: ""
+	}
+
+	CosmicGeneralSigil: {
+		DisplayName: Cosmic General Sigil
+		Tooltip: ""
+	}
+
+	DesertMegSigil: {
+		DisplayName: Desert Meg Sigil
+		Tooltip: ""
+	}
+
+	DesertSerpentSigil: {
+		DisplayName: Desert Serpent Sigil
+		Tooltip: ""
+	}
+
+	PillarStarterBag: {
+		DisplayName: Pillar Starter Bag
+		Tooltip: ""
+	}
+
+	TyrantWarriorSigil: {
+		DisplayName: Tyrant Warrior Sigil
+		Tooltip: ""
+	}
+
+	UltimateSingularitySigil: {
+		DisplayName: Ultimate Singularity Sigil
+		Tooltip: ""
+	}
+
+	VoidSnailShell: {
+		DisplayName: Void Snail Shell
+		Tooltip: ""
+	}
+
+	ElectriciteBlade: {
+		DisplayName: Electricite Blade
+		Tooltip: ""
+	}
+
+	ElectriciteCuirass: {
+		DisplayName: Electricite Cuirass
+		Tooltip: ""
+	}
+
+	HeraldPillarFragment: {
+		DisplayName: Herald Pillar Fragment
+		Tooltip: ""
+	}
+
+	UltimateSingularityCore: {
+		DisplayName: Ultimate Singularity Core
+		Tooltip: ""
+	}
+
+	AuricTeslaAnvilItem: {
+		DisplayName: Auric Tesla Anvil Item
+		Tooltip: ""
+	}
+
+	HallowedOre: {
+		DisplayName: Hallowed Ore
+		Tooltip: ""
+	}
+
+	MarianaPearlCharm: {
+		DisplayName: Mariana Pearl Charm
+		Tooltip: ""
+	}
+
+	MarianaScale: {
+		DisplayName: Mariana Scale
+		Tooltip: ""
+	}
+
+	MarianaTrenchDivingSuit: {
+		DisplayName: Mariana Trench Diving Suit
+		Tooltip: ""
+	}
+
+	MarianaTrenchStoneBlockItem: {
+		DisplayName: Mariana Trench Stone Block Item
+		Tooltip: ""
+	}
+
+	MarianaTrident: {
+		DisplayName: Mariana Trident
+		Tooltip: ""
+	}
+
+	UnhallowedOre: {
+		DisplayName: Unhallowed Ore
+		Tooltip: ""
+	}
+
+	VoidDepthsDivingSuit: {
+		DisplayName: Void Depths Diving Suit
+		Tooltip: ""
+	}
+
+	VoidDepthSpear: {
+		DisplayName: Void Depth Spear
+		Tooltip: ""
+	}
+
+	VoidDepthStoneBlockItem: {
+		DisplayName: Void Depth Stone Block Item
+		Tooltip: ""
+	}
+
+	VoidOre: {
+		DisplayName: Void Ore
+		Tooltip: ""
+	}
+
+	VoidPressureCore: {
+		DisplayName: Void Pressure Core
+		Tooltip: ""
+	}
+
+	VoidScale: {
+		DisplayName: Void Scale
+		Tooltip: ""
+	}
+
+	Annihilator: {
+		DisplayName: Annihilator
+		Tooltip: ""
+	}
+
+	ArchOfTheCosmos: {
+		DisplayName: Arch Of The Cosmos
+		Tooltip: ""
+	}
+
+	GalaxiaDestroyer: {
+		DisplayName: Galaxia Destroyer
+		Tooltip: ""
+	}
+
+	HallowedPickaxe: {
+		DisplayName: Hallowed Pickaxe
+		Tooltip: ""
+	}
+
+	Murakatana: {
+		DisplayName: Murakatana
+		Tooltip: ""
+	}
+
+	Obliterator: {
+		DisplayName: Obliterator
+		Tooltip: ""
+	}
+
+	ElectriciteForgeItem: {
+		DisplayName: Electricite Forge Item
+		Tooltip: ""
+	}
+
+	AetherfallMantle: {
+		DisplayName: Aetherfall Mantle
+		Tooltip: ""
+	}
+
+	AetherglassBlockItem: {
+		DisplayName: Aetherglass Block Item
+		Tooltip: ""
+	}
+
+	AetherglassWallItem: {
+		DisplayName: Aetherglass Wall Item
+		Tooltip: ""
+	}
+
+	AetherfallSigil: {
+		DisplayName: Aetherfall Sigil
+		Tooltip: ""
+	}
+
+	UnhallowedBar: {
+		DisplayName: Unhallowed Bar
+		Tooltip: ""
+	}
+}
+
+Projectiles: {
+	HellfireAbyssSlash.DisplayName: Hellfire Abyss Slash
+	HellfireProjectile.DisplayName: Hellfire Projectile
+	YaronPrismaticFlame.DisplayName: Yaron Prismatic Flame
+	YharonBlazingOrb.DisplayName: Yharon Blazing Orb
+	AstralSeekingShardProjectile.DisplayName: Astral Seeking Shard Projectile
+	CosmicArcProjectile.DisplayName: Cosmic Arc Projectile
+	SoulOfInfinityOrbitProjectile.DisplayName: Soul Of Infinity Orbit Projectile
+}
+
+Biomes: {
+	HellfireTempleBiome: {
+		DisplayName: Hellfire Temple
+		TownNPCDialogueName: the Hellfire Temple
+	}
+
+	HellfireAbyssBiome: {
+		DisplayName: Hellfire Abyss Biome
+		TownNPCDialogueName: the Hellfire Abyss Biome
+	}
+
+	ElectricTempleBiome: {
+		TownNPCDialogueName: the Electric Temple Biome
+		DisplayName: Electric Temple Biome
+	}
+
+	AstralBiome: {
+		DisplayName: Astral Biome
+		TownNPCDialogueName: the Astral Biome
+	}
+
+	MarianaTrenchBiome: {
+		DisplayName: Mariana Trench Biome
+		TownNPCDialogueName: the Mariana Trench Biome
+	}
+
+	VoidDepthsBiome: {
+		DisplayName: Void Depths Biome
+		TownNPCDialogueName: the Void Depths Biome
+	}
+}
+
+Tiles: {
+	AstralFurnace.MapEntry: Astral Furnace
+	HellfireTempleBrickTile.MapEntry: Hellfire Temple Brick
+	HellfireTempleCrystalTile.MapEntry: Hellfire Temple Crystal
+	HellfireTemplePillarTile.MapEntry: Hellfire Temple Pillar
+	HellfireTemplePlatformTile.MapEntry: Hellfire Temple Platform
+	AbyssalHellstoneTile.MapEntry: Abyssal Hellstone Tile
+	ElectricTempleBrickTile.MapEntry: Electric Temple Brick Tile
+	ElectricOreTile.MapEntry: Electric Ore Tile
+	AuricTeslaOreTile.MapEntry: Auric Tesla Ore Tile
+	AstralOreTile.MapEntry: Astral Ore Tile
+	AuricTeslaAnvilTile.MapEntry: Auric Tesla Anvil Tile
+	ElectriciteForgeTile.MapEntry: Electricite Forge Tile
+	HallowedOreTile.MapEntry: Hallowed Ore Tile
+	MarianaTrenchStoneTile.MapEntry: Mariana Trench Stone Tile
+	UnhallowedOreTile.MapEntry: Unhallowed Ore Tile
+	VoidDepthStoneTile.MapEntry: Void Depth Stone Tile
+	VoidOreTile.MapEntry: Void Ore Tile
+	AetherglassBlockTile.MapEntry: Aetherglass Block Tile
+}
+
+Configs: {
+	TerrariaGodsConfig: {
+		DisplayName: Terraria Gods Config
+
+		Headers: {
+			ChaosDifficulty: Chaos Difficulty Header
+			LegendaryDifficulty: Legendary Difficulty Header
+		}
+
+		ChaosDifficulty: {
+			Label: Chaos Difficulty
+			Tooltip: Enables Chaos boss scaling for this world. Disabled by default.
+		}
+
+		ChaosBossHealthMultiplier: {
+			Label: Boss Health Multiplier
+			Tooltip: Sets boss maximum health in Chaos Difficulty.
+		}
+
+		ChaosBossDamageMultiplier: {
+			Label: Boss Damage Multiplier
+			Tooltip: Sets boss contact damage in Chaos Difficulty.
+		}
+
+		ChaosEnrageProjectiles: {
+			Label: Extra Enrage Attacks
+			Tooltip: Enables extra projectiles for Terraria Gods bosses and Plantera below half health.
+		}
+
+		ChaosChatAnnouncement: {
+			Label: Announce Chaos Difficulty
+			Tooltip: Shows a chat message when a world loads with Chaos Difficulty enabled.
+		}
+
+		LegendaryDifficulty: {
+			Label: Legendary Difficulty
+			Tooltip: ""
+		}
+
+		ChaosVanillaBossAttacks: {
+			Label: Chaos Vanilla Boss Attacks
+			Tooltip: ""
+		}
+	}
+}
+
+Walls.AetherglassWall.MapEntry: Aetherglass Wall
+BossChecklistIntegration.Aetherfall.EntryName: Aetherfall

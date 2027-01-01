@@ -111,6 +111,18 @@ Mods: {
 			AetherfallSovereign: {
 				DisplayName: Aetherfall Sovereign
 			}
+			Fr2Tumiriz: {
+				DisplayName: "Fr-2 Tumiriz"
+			}
+			Ds6Tomiris: {
+				DisplayName: "Ds-6 Tomiris"
+			}
+			Zx8Thumatoz: {
+				DisplayName: "Zx-8 Thumatoz"
+			}
+			Va7Thariz: {
+				DisplayName: "Va-7 Thariz"
+			}
 		}
 		Buffs: {
 			VoidPressureDebuff: {
@@ -482,6 +494,22 @@ Mods: {
 			}
 			AetherfallWallItem: {
 				DisplayName: Aetherfall Prism Wall
+			}
+			TumirizSigil: {
+				DisplayName: "Tumiriz's Targeting Core"
+				Tooltip: Summons Fr-2 Tumiriz after the Primordial Wyrm has been defeated
+			}
+			TomirisSigil: {
+				DisplayName: "Tomiris's Directive"
+				Tooltip: Summons Ds-6 Tomiris after Fr-2 Tumiriz has been defeated
+			}
+			ThumatozSigil: {
+				DisplayName: "Thumatoz's Coil Beacon"
+				Tooltip: Summons Zx-8 Thumatoz after Ds-6 Tomiris has been defeated
+			}
+			TharizSigil: {
+				DisplayName: "Thariz's Armament Key"
+				Tooltip: Summons Va-7 Thariz after Zx-8 Thumatoz has been defeated
 			}
 		}
 		Tiles: {
